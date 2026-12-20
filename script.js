@@ -160,9 +160,62 @@
     const emailBtn = bookingForm.querySelector("[data-send-email]");
     if (emailBtn) {
       emailBtn.addEventListener("click", () => {
+        const recipient = "mistertwin@hotmail.fr";
         const subject = "Demande de réservation — mistertwin.com";
         const body = buildMessage();
-        window.location.href = "mailto:mistertwin@hotmail.fr?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        const mailtoUrl =
+          "mailto:" + recipient +
+          "?subject=" + encodeURIComponent(subject) +
+          "&body=" + encodeURIComponent(body);
+        const gmailUrl =
+          "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(recipient) +
+          "&su=" + encodeURIComponent(subject) +
+          "&body=" + encodeURIComponent(body);
+        const outlookUrl =
+          "https://outlook.live.com/mail/0/deeplink/compose?to=" + encodeURIComponent(recipient) +
+          "&subject=" + encodeURIComponent(subject) +
+          "&body=" + encodeURIComponent(body);
+
+        // Trigger native mail client via anchor click
+        const mailAnchor = document.createElement("a");
+        mailAnchor.href = mailtoUrl;
+        mailAnchor.style.display = "none";
+        document.body.appendChild(mailAnchor);
+        mailAnchor.click();
+        document.body.removeChild(mailAnchor);
+
+        // Always show immediate webmail & copy fallback (for PCs without a mailto handler)
+        const escAttr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+        let box = bookingForm.querySelector(".email-fallback");
+        if (!box) {
+          box = document.createElement("div");
+          box.className = "email-fallback";
+          box.setAttribute("role", "region");
+          box.setAttribute("aria-live", "polite");
+          bookingForm.appendChild(box);
+        }
+        box.innerHTML =
+          '<div class="email-fallback-title">Votre messagerie ne s’est pas ouverte ? Choisissez votre webmail ou copiez la demande :</div>' +
+          '<div class="email-fallback-actions">' +
+          '  <a class="btn btn-primary btn-sm" href="' + escAttr(gmailUrl) + '" target="_blank" rel="noopener noreferrer">Ouvrir dans Gmail ↗</a>' +
+          '  <a class="btn btn-outline btn-sm" href="' + escAttr(outlookUrl) + '" target="_blank" rel="noopener noreferrer">Ouvrir dans Outlook ↗</a>' +
+          '  <button type="button" class="btn btn-outline btn-sm" data-copy-email-brief>Copier l’email &amp; le message</button>' +
+          "</div>" +
+          '<div class="email-fallback-note">Destinataire : <strong>' + recipient + '</strong> • <a href="' + escAttr(mailtoUrl) + '" style="text-decoration:underline;color:var(--accent-light);">Réessayer l’app Mail</a></div>';
+        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        const copyBriefBtn = box.querySelector("[data-copy-email-brief]");
+        if (copyBriefBtn) {
+          copyBriefBtn.addEventListener("click", async () => {
+            const fullText = "À : " + recipient + "\nObjet : " + subject + "\n\n" + body;
+            try {
+              await navigator.clipboard.writeText(fullText);
+              copyBriefBtn.textContent = "Copié ✓ (collez dans votre mail)";
+            } catch {
+              window.prompt("Copiez votre message pour " + recipient + " :", fullText);
+            }
+          });
+        }
       });
     }
   }
@@ -218,8 +271,8 @@
       '    <button type="submit" class="btn btn-primary btn-block">Déverrouiller</button>' +
       "  </form>" +
       '  <div id="artist-pin-result" class="pin-result">' +
-      '    <a id="artist-stats-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Ouvrir le suivi d’audience Umami →</a>' +
-      '    <small style="color:var(--text-subtle);font-size:0.76rem;">Lien privé prêt — cliquez si la fenêtre ne s’est pas ouverte automatiquement.</small>' +
+      '    <a id="artist-stats-link" href="#" class="btn btn-primary btn-block">Ouvrir le suivi d’audience Umami →</a>' +
+      '    <small style="color:var(--text-subtle);font-size:0.76rem;">Redirection en cours dans cette fenêtre…</small>' +
       "  </div>" +
       "</div>";
     document.body.appendChild(pinModal);
@@ -261,9 +314,7 @@
     }
   });
 
-  pinForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const code = pinInput.value.trim();
+  const unlockWithCode = (code) => {
     if (fnv1a("MT_CHECK_" + code) !== CHECK_HASH) {
       pinError.textContent = "Code incorrect.";
       pinInput.value = "";
@@ -278,7 +329,19 @@
     statsLink.setAttribute("href", url);
     pinForm.style.display = "none";
     pinResult.classList.add("visible");
-    window.open(url, "_blank", "noopener,noreferrer");
+    window.location.href = url;
+  };
+
+  pinForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    unlockWithCode(pinInput.value.trim());
+  });
+
+  pinInput.addEventListener("input", () => {
+    const code = pinInput.value.trim();
+    if (code.length === 4 && fnv1a("MT_CHECK_" + code) === CHECK_HASH) {
+      unlockWithCode(code);
+    }
   });
 
   document.addEventListener("keydown", (e) => {
