@@ -99,8 +99,15 @@
   function activateWorld(id) {
     document.querySelectorAll("[data-world-tab]").forEach((tab) => {
       const active = tab.getAttribute("data-world-tab") === id;
-      tab.classList.toggle("is-active", active);
-      tab.setAttribute("aria-selected", String(active));
+      tab.setAttribute("aria-pressed", String(active));
+      const card = tab.closest("[data-world-card]");
+      if (card) {
+        card.classList.toggle("is-active", active);
+        const hint = card.querySelector(".world-tab-hint");
+        if (hint) {
+          hint.textContent = active ? "Aperçu affiché ✓" : "Voir l’aperçu ↓";
+        }
+      }
     });
     document.querySelectorAll("[data-world-panel]").forEach((panel) => {
       panel.classList.toggle("is-active", panel.getAttribute("data-world-panel") === id);

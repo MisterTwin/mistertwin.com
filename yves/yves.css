@@ -546,7 +546,7 @@ p {
 .world-tabs {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  gap: 16px;
   margin-bottom: 24px;
 }
 
@@ -554,27 +554,57 @@ p {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 18px 20px;
-  border-radius: 12px;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 14px;
   border: 1px solid var(--border);
-  background: rgba(20, 17, 14, 0.72);
-  color: var(--text-muted);
+  background: rgba(20, 17, 14, 0.85);
+  color: var(--text);
   text-align: left;
-  transition: transform 0.2s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.22s ease, border-color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+}
+
+.world-tab.u-noir {
+  background: linear-gradient(155deg, #1B1611, #0E0C0A);
+  border-color: rgba(201, 164, 97, 0.34);
+}
+
+.world-tab.u-saphir {
+  background: linear-gradient(155deg, #12213C, #081120);
+  border-color: rgba(212, 175, 55, 0.34);
+}
+
+.world-tab.u-ivoire {
+  background: linear-gradient(155deg, #FFFFFF, #F2EBDC);
+  border-color: rgba(154, 115, 50, 0.42);
+  color: #1F1B17;
 }
 
 .world-tab:hover {
   transform: translateY(-2px);
-  border-color: var(--border-strong);
-  color: var(--text);
+  border-color: var(--tab-accent, var(--gold-bright));
 }
 
 .world-tab.is-active {
   border-color: var(--tab-accent, var(--gold-bright));
-  background: rgba(255, 255, 255, 0.055);
-  color: var(--text);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--tab-accent, var(--gold)) inset;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.42), 0 0 0 1px var(--tab-accent, var(--gold)) inset;
+}
+
+.world-tab.u-ivoire.is-active {
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35), 0 0 0 2px #9A7332 inset;
+}
+
+.world-tab-trigger {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
 }
 
 .world-tab-top {
@@ -605,21 +635,93 @@ p {
   display: inline-block;
 }
 
-.world-tab strong {
+.world-tab.u-ivoire .swatches i {
+  border-color: rgba(31, 27, 23, 0.25);
+}
+
+.world-tab-trigger strong {
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.55rem;
+  font-size: 1.62rem;
   font-weight: 600;
   line-height: 1.05;
   color: inherit;
 }
 
-.world-tab small {
-  font-size: 0.78rem;
-  color: var(--text-subtle);
+.world-tab-trigger small {
+  font-size: 0.81rem;
+  color: var(--text-muted);
+  line-height: 1.45;
 }
 
-.world-tab.is-active small {
-  color: var(--text-muted);
+.world-tab.u-ivoire .world-tab-trigger small {
+  color: #4D453C;
+}
+
+.world-tab-hint {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-subtle);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.2s ease;
+}
+
+.world-tab.is-active .world-tab-hint {
+  color: var(--tab-accent, var(--gold-bright));
+  background: rgba(201, 164, 97, 0.16);
+  border-color: var(--tab-accent, var(--gold-bright));
+}
+
+.world-tab.u-ivoire .world-tab-hint {
+  color: #6E5B3E;
+  background: rgba(154, 115, 50, 0.08);
+  border-color: rgba(154, 115, 50, 0.25);
+}
+
+.world-tab.u-ivoire.is-active .world-tab-hint {
+  color: #FAF7F0;
+  background: #9A7332;
+  border-color: #9A7332;
+}
+
+.world-tab-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.world-tab.u-ivoire .world-tab-actions {
+  border-top-color: rgba(154, 115, 50, 0.22);
+}
+
+.world-tab-actions .btn {
+  min-height: 40px;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+}
+
+.world-tab-actions .btn-full {
+  grid-column: 1 / -1;
+}
+
+.world-tab.u-ivoire .btn-ghost {
+  color: #1F1B17;
+  border-color: rgba(154, 115, 50, 0.45);
+  background: rgba(154, 115, 50, 0.08);
+}
+
+.world-tab.u-ivoire .btn-ghost:hover {
+  background: rgba(154, 115, 50, 0.16);
+  border-color: #9A7332;
 }
 
 /* Chameleon Active Stage Panel */
@@ -681,26 +783,20 @@ p {
 }
 
 .world-highlights li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 0.89rem;
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.9rem;
   color: var(--text);
+  line-height: 1.55;
 }
 
 .world-highlights li::before {
   content: "✦";
+  position: absolute;
+  left: 0;
+  top: 2px;
   color: var(--stage-accent);
   font-size: 0.78rem;
-  margin-top: 3px;
-  flex-shrink: 0;
-}
-
-.world-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 22px;
 }
 
 .world-subpages {
@@ -1010,112 +1106,6 @@ p {
 }
 
 /* ==========================================================================
-   3 PILLARS SUMMARY CARDS (Direct at-a-glance bookmark grid)
-   ========================================================================== */
-.pillars-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 28px;
-}
-
-.pillar-card {
-  display: flex;
-  flex-direction: column;
-  padding: 24px;
-  border-radius: 14px;
-  border: 1px solid var(--border);
-  transition: transform 0.22s ease, border-color 0.22s ease;
-}
-
-.pillar-card:hover {
-  transform: translateY(-3px);
-}
-
-.pillar-card.p-noir {
-  background: linear-gradient(155deg, #1B1611, #0E0C0A);
-  border-color: rgba(201, 164, 97, 0.42);
-}
-
-.pillar-card.p-saphir {
-  background: linear-gradient(155deg, #12213C, #081120);
-  border-color: rgba(212, 175, 55, 0.42);
-}
-
-.pillar-card.p-ivoire {
-  background: linear-gradient(155deg, #FFFFFF, #F2EBDC);
-  border-color: rgba(154, 115, 50, 0.45);
-  color: #1F1B17;
-}
-
-.pillar-card.p-ivoire p,
-.pillar-card.p-ivoire .pillar-sub {
-  color: #4D453C;
-}
-
-.pillar-card.p-ivoire h3 {
-  color: #1F1B17;
-}
-
-.pillar-card.p-ivoire .pillar-addr {
-  color: #8A6526;
-}
-
-.pillar-card.p-ivoire .btn-ghost {
-  color: #1F1B17;
-  border-color: rgba(154, 115, 50, 0.45);
-  background: rgba(154, 115, 50, 0.08);
-}
-
-.pillar-label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--gold-bright);
-  margin-bottom: 6px;
-}
-
-.pillar-card.p-ivoire .pillar-label {
-  color: #9A7332;
-}
-
-.pillar-card h3 {
-  font-size: 1.85rem;
-  margin-bottom: 4px;
-}
-
-.pillar-addr {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--gold-bright);
-  margin-bottom: 12px;
-}
-
-.pillar-card p {
-  font-size: 0.9rem;
-  flex: 1;
-  margin-bottom: 18px;
-}
-
-.pillar-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
-}
-
-.pillar-actions .btn {
-  min-height: 42px;
-  padding: 8px 12px;
-  font-size: 0.8rem;
-}
-
-.pillar-actions .btn-full {
-  grid-column: 1 / -1;
-}
-
-/* ==========================================================================
    UMAMI VIP COCKPIT CARD
    ========================================================================== */
 .stats-cockpit {
@@ -1391,7 +1381,6 @@ p {
     gap: 28px;
   }
 
-  .pillars-grid,
   .notes-grid,
   .world-tabs {
     grid-template-columns: 1fr;
@@ -1441,8 +1430,7 @@ p {
     aspect-ratio: 16 / 10;
   }
 
-  .hero-cta-row .btn,
-  .world-actions .btn {
+  .hero-cta-row .btn {
     width: 100%;
   }
 }
