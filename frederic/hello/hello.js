@@ -1,12 +1,12 @@
 /* ==========================================================================
-   LA LOGE PRIVÉE DE TONTON FRED — /frederic/hello/
-   Self-contained Interactions (Dynamic Domain-Agnostic Links + Trilingual Preview)
+   ESPACE PRIVÉ DE TONTON FRED — /frederic/hello/
+   Self-contained Interactions (Dynamic Domain + Trilingual Preview + Email Fallback)
    ========================================================================== */
 (function () {
   "use strict";
 
-  // Dynamically resolves parent /frederic/ URL so the folder stays portable to any future domain
   const FRED_BASE = new URL("../", window.location.href).href;
+  const KEVIN_EMAIL = "azoulay.kevin@gmail.com";
   const toastEl = document.getElementById("toast");
   const confettiEl = document.getElementById("confetti");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -21,12 +21,12 @@
     toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2800);
   }
 
-  function burstGoldConfetti() {
+  function burstConfetti() {
     if (!confettiEl || reducedMotion.matches) return;
     clearTimeout(confettiTimer);
-    const colors = ["#DFB753", "#F8DF94", "#38BDF8", "#FFFFFF", "#22C55E"];
+    const colors = ["#DFB753", "#F8DF94", "#38BDF8", "#22C55E", "#FFFFFF"];
     const frag = document.createDocumentFragment();
-    for (let i = 0; i < 46; i++) {
+    for (let i = 0; i < 44; i++) {
       const s = document.createElement("span");
       s.style.setProperty("--x", (Math.random() * 100).toFixed(1) + "%");
       s.style.setProperty("--size", (6 + Math.random() * 10).toFixed(0) + "px");
@@ -42,8 +42,7 @@
   }
 
   function resolveFredUrl(query) {
-    if (!query) return FRED_BASE;
-    return FRED_BASE + query;
+    return query ? FRED_BASE + query : FRED_BASE;
   }
 
   async function copyText(text, btn, toastLabel) {
@@ -56,7 +55,7 @@
         setTimeout(() => { btn.textContent = old; }, 1800);
       }
     } catch (err) {
-      window.prompt("Copie ce lien :", text);
+      window.prompt("Copie :", text);
     }
   }
 
@@ -74,12 +73,12 @@
     window.open("https://wa.me/?text=" + encodeURIComponent(fullMsg), "_blank", "noopener,noreferrer");
   }
 
-  // Interactive FR / HE (RTL) / EN Miniature Preview Switcher
+  // Live miniature preview of the single smart page across FR / HE (RTL) / EN
   const previews = {
     fr: {
       dir: "ltr",
       bar: "mistertwin.com/frederic/",
-      badge: "FR • LTR",
+      badge: "Auto • FR",
       brand: "FRÉDÉRIC AZOULAY",
       nav: ["Simhas", "Vidéos", "Contact"],
       kicker: "Jérusalem • Netanya • Tel-Aviv • Tout Israël",
@@ -87,7 +86,7 @@
       copy: "Sur scène depuis 1992, installé en Israël depuis 2008. Houppa live, Bar-Mitzva, Henné, Galas casher &amp; Piano-Bar.",
       btn1: "WhatsApp 054-909-3496",
       btn2: "Appeler",
-      tags: ["בס״ד • Shomer Chabbat", "6 vidéos @azoulayfrederic", "Formulaire FR"]
+      tags: ["בס״ד • Shomer Chabbat", "6 vidéos @azoulayfrederic", "Détection auto FR"]
     },
     he: {
       dir: "rtl",
@@ -100,7 +99,7 @@
       copy: "על הבמות מאז 1992 ופועל בישראל מאז 2008. חתונות, חופה לייב, בר מצווה, חינה, הקפות שניות וערבי גאלה למהדרין.",
       btn1: "וואטסאפ 054-909-3496",
       btn2: "חייגו עכשיו",
-      tags: ["בס״ד • שומר שבת", "6 סרטונים מהערוץ", "טופס מלא בעברית"]
+      tags: ["בס״ד • שומר שבת", "6 סרטונים מהערוץ", "פריסה מלאה מימין לשמאל"]
     },
     en: {
       dir: "ltr",
@@ -135,12 +134,8 @@
     document.querySelectorAll("[data-preview-lang]").forEach((btn) => {
       const active = btn.getAttribute("data-preview-lang") === lang;
       btn.setAttribute("aria-pressed", String(active));
-      const card = btn.closest(".lang-card");
-      if (card) {
-        card.classList.toggle("is-active", active);
-        const hint = card.querySelector(".lang-hint");
-        if (hint) hint.textContent = active ? "Aperçu affiché ✓" : "Voir l’aperçu ↓";
-      }
+      const chip = btn.closest(".lang-chip");
+      if (chip) chip.classList.toggle("is-active", active);
     });
     if (barEl) barEl.textContent = p.bar;
     if (badgeEl) badgeEl.textContent = p.badge;
@@ -154,7 +149,7 @@
     if (btn2El) btn2El.textContent = p.btn2;
     if (stripEl) {
       stripEl.innerHTML = p.tags
-        .map((tag, i) => '<span class="mock-tag" style="' + (i === 0 ? "background:rgba(223,183,83,0.18);color:#F8DF94;" : "background:rgba(255,255,255,0.08);color:#D6E0F0;") + '">' + tag + "</span>")
+        .map((tag, i) => '<span class="mock-tag" style="' + (i === 0 ? "background:rgba(223,183,83,0.18);color:#F8DF94;" : "background:rgba(56,189,248,0.14);color:#E0F2FE;") + '">' + tag + "</span>")
         .join("");
     }
   }
@@ -163,6 +158,62 @@
     btn.addEventListener("click", () => setPreview(btn.getAttribute("data-preview-lang")));
   });
   setPreview("fr");
+
+  // "Mail Fleuve" button with immediate Gmail / Outlook / Copy fallback (same reliability as rest of site)
+  const emailKevinBtn = document.querySelector("[data-email-kevin]");
+  if (emailKevinBtn) {
+    emailKevinBtn.addEventListener("click", () => {
+      const subject = "Modifs / ajouts pour ma page mistertwin.com/frederic";
+      const body =
+        "Salut Kévin,\n\n" +
+        "Voici tout ce que je voudrais changer ou ajouter sur ma page :\n\n" +
+        "1. Textes / infos :\n- \n\n" +
+        "2. Photos / vidéos (avec une petite ligne de contexte pour chacune) :\n- \n\n" +
+        "3. Autres idées :\n- \n\n" +
+        "Merci !\nFrédéric";
+
+      const mailtoUrl =
+        "mailto:" + KEVIN_EMAIL +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+      const gmailUrl =
+        "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(KEVIN_EMAIL) +
+        "&su=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+      const outlookUrl =
+        "https://outlook.live.com/mail/0/deeplink/compose?to=" + encodeURIComponent(KEVIN_EMAIL) +
+        "&subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+      const a = document.createElement("a");
+      a.href = mailtoUrl;
+      a.style.display = "none";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+
+      const card = emailKevinBtn.closest(".note-card");
+      if (!card) return;
+      const escAttr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+      let box = card.querySelector(".email-fallback");
+      if (!box) {
+        box = document.createElement("div");
+        box.className = "email-fallback";
+        box.setAttribute("role", "region");
+        box.setAttribute("aria-live", "polite");
+        card.appendChild(box);
+      }
+      box.innerHTML =
+        '<div class="email-fallback-title">Ta messagerie ne s’est pas ouverte ? Choisis ton webmail ou copie l’adresse :</div>' +
+        '<div class="email-fallback-actions">' +
+        '  <a class="btn btn-gold btn-sm" href="' + escAttr(gmailUrl) + '" target="_blank" rel="noopener noreferrer">Ouvrir dans Gmail ↗</a>' +
+        '  <a class="btn btn-electric btn-sm" href="' + escAttr(outlookUrl) + '" target="_blank" rel="noopener noreferrer">Ouvrir dans Outlook ↗</a>' +
+        '  <button type="button" class="btn btn-ghost btn-sm" data-copy-text="' + KEVIN_EMAIL + '">Copier ' + KEVIN_EMAIL + "</button>" +
+        "</div>" +
+        '<div class="email-fallback-note">Destinataire : <strong>' + KEVIN_EMAIL + '</strong> • <a href="' + escAttr(mailtoUrl) + '" style="text-decoration:underline;color:#93C5FD;">Réessayer l’app Mail</a></div>';
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  }
 
   document.addEventListener("click", (e) => {
     const copyFred = e.target.closest("[data-copy-fred]");
@@ -194,12 +245,12 @@
     }
 
     if (e.target.closest("[data-celebrate]")) {
-      burstGoldConfetti();
+      burstConfetti();
     }
   });
 
   const revealBtn = document.getElementById("reveal-btn");
   if (revealBtn) {
-    revealBtn.addEventListener("click", () => burstGoldConfetti());
+    revealBtn.addEventListener("click", () => burstConfetti());
   }
 })();
