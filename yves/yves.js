@@ -178,6 +178,12 @@
       desc: "Présente clairement les 3 options : Frédéric seul directement en Israël (0 vol), ta venue, ou le duo réuni.",
       msg: "Bonjour, voici notre page dédiée aux événements francophones en Israël (Frédéric sur place, Yves ou Les Twin Brothers) :"
     },
+    frederic: {
+      path: "/frederic/",
+      title: "Page Solo Trilingue de Frédéric en Israël (FR / EN / עברית)",
+      desc: "Mini-site autonome 100 % dédié à Frédéric (DJ Live, chanteur, vibe judaïque assumée, Shomer Chabbat, 054-909-3496) avec switch FR / EN / hébreu RTL.",
+      msg: "Bonjour, voici la page officielle de mon frère Frédéric Azoulay (DJ Live & chanteur en Israël — FR / EN / עברית) :"
+    },
     twins: {
       path: "/twins/",
       title: "Duo Les Twin Brothers (Yves & Frédéric)",
