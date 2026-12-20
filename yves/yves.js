@@ -174,9 +174,9 @@
     },
     israel: {
       path: "/israel/",
-      title: "Événements en Israël (Twin Brothers, Musiciens & Solo Yves)",
-      desc: "Met en avant la formule Duo Les Twin Brothers + musiciens live sur place et tes venues en Israël (avec un lien discret vers Frédéric).",
-      msg: "Bonjour, voici notre page dédiée aux événements francophones en Israël (Les Twin Brothers, musiciens live & Yves Azoulay) :"
+      title: "Événements en Israël (Duo Twin Brothers & Musiciens)",
+      desc: "Met en avant la formule Duo Les Twin Brothers réunis + musiciens live sur place en Israël (un seul vol depuis la France, et un lien discret vers Frédéric).",
+      msg: "Bonjour, voici notre page dédiée aux événements francophones en Israël (Les Twin Brothers réunis & musiciens live sur place) :"
     },
     frederic: {
       path: "/frederic/",
