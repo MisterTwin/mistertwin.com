@@ -4,107 +4,231 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,follow">
-  <title>Yves • Guide des pages Mister Twin</title>
-  <style>
-    * { box-sizing:border-box }
-    body { background:#faf6ec; color:#272421; margin:4rem auto; width:min(92%,980px); font:16px/1.5 Arial,sans-serif }
-    header { max-width:680px }
-    small, h2 { font:bold 14px Arial; letter-spacing:.12em; text-transform:uppercase; color:#805325 }
-    h1 { font:normal clamp(42px,6vw,72px)/1 Georgia; margin:.4em 0; letter-spacing:-.04em }
-    h2 { margin:3rem 0 1rem }
-    article { display:grid; grid-template-columns:30% 1fr auto; gap:20px; align-items:center; border-top:1px solid #d5c7ae; padding:22px 0 }
-    a { font:bold 22px Georgia; color:inherit; text-decoration:none }
-    a:hover { text-decoration:underline }
-    span { display:block; font:14px Arial; margin-top:6px; color:#805325 }
-    article p { margin:0 }
-    button { background:#243c35; color:white; border:0; border-radius:30px; padding:14px 18px; font-weight:bold; cursor:pointer }
-    button:hover { background:#805325 }
-    @media(max-width:720px) { article { grid-template-columns:1fr; gap:12px; justify-items:start } }
-    @media print { button { display:none } article { break-inside:avoid } }
-  </style>
+  <meta name="theme-color" content="#0C0A09">
+  <title>Mazal Tov, Yves ! — Le cadeau de Kévin</title>
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261220c">
+  <link rel="stylesheet" href="gift.css">
+  <script defer src="gift.js"></script>
 </head>
-<body>
-  <header>
-    <small>Mister Twin &nbsp; / &nbsp; Guide pour Yves</small>
-    <h1>Quelle page envoyer à ton contact ?</h1>
-    <p>Yves, ton site présente tes prestations selon le public et l’occasion. Si tu connais déjà le projet, envoie directement la page qui lui correspond. La personne y trouvera les extraits et les coordonnées utiles pour te répondre.</p>
-    <p>Clique sur un titre pour voir la page ou copie son lien pour le partager par WhatsApp ou par e-mail.</p>
+<body class="gift-page" data-theme="noir-or">
+  <header class="gift-stage" id="haut">
+    <div class="gift-wrap">
+      <div class="gift-topline">
+        <a class="gift-brand" href="/">MISTER TWIN <span aria-hidden="true">✦</span></a>
+        <a class="gift-shortcut" href="#pages">Mes liens ↓</a>
+      </div>
+
+      <div class="gift-grid">
+        <div class="gift-heading">
+          <div class="eyebrow">De Kévin, pour Yves</div>
+          <h1>Mazal Tov,<br><em>tonton Yves !</em></h1>
+        </div>
+
+        <div class="gift-picture">
+          <div class="gift-record" aria-hidden="true"></div>
+          <figure class="gift-photo">
+            <img src="../img/Yves-EDIT.jpg" alt="Yves Azoulay, souriant, micro à la main" width="810" height="812" fetchpriority="high">
+            <figcaption>Mister Twin <span>Yves Azoulay</span></figcaption>
+          </figure>
+          <div class="gift-ribbon" aria-hidden="true"><span></span></div>
+          <span class="gift-star gift-star-one" aria-hidden="true">✦</span>
+          <span class="gift-star gift-star-two" aria-hidden="true">✧</span>
+        </div>
+
+        <div class="gift-message">
+          <p class="gift-lead">Je t’offre ton nouveau site <strong>mistertwin.com</strong>, créé à 100&nbsp;% par l’IA.</p>
+          <p>Dix pages à toi pour faire découvrir ton talent de crooner, DJ, animateur et Twin Brother. De belles soirées t’attendent !</p>
+          <p class="gift-signature">Avec toute mon affection,<br><strong>Kévin, ton neveu</strong></p>
+          <a class="gift-open" id="ouvrir-cadeau" href="#pages">
+            Déballer mon cadeau <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </div>
   </header>
-  <main>
-    <section>
-      <h2>Yves en solo</h2>
-      <article>
-        <a href="/">Mister Twin ↗<span>mistertwin.com/</span></a>
-        <p>Pour un premier contact qui souhaite découvrir ta voix, tes vidéos et les prestations possibles.</p>
-        <button type="button" aria-label="Copier le lien vers Mister Twin">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/restaurants/">Restaurants et hôtels ↗<span>mistertwin.com/restaurants</span></a>
-        <p>Aux restaurateurs, hôteliers et responsables de bars qui cherchent une ambiance live pour le dîner ou une soirée régulière.</p>
-        <button type="button" aria-label="Copier le lien vers Restaurants et hôtels">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/mariages/">Mariages ↗<span>mistertwin.com/mariages</span></a>
-        <p>Aux futurs mariés et wedding planners qui veulent du jazz au cocktail et un DJ pour la soirée.</p>
-        <button type="button" aria-label="Copier le lien vers Mariages">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/seniors/">Établissements seniors ↗<span>mistertwin.com/seniors</span></a>
-        <p>Aux directions d’EHPAD, IDEC, équipes d’animation, résidences seniors, CCAS et mairies. Signale la fiche A4 et les forfaits anniversaires.</p>
-        <button type="button" aria-label="Copier le lien vers Établissements seniors">Copier le lien</button>
-      </article>
+
+  <main class="gift-wrap gift-directory" id="pages" tabindex="-1">
+    <div class="directory-heading">
+      <div>
+        <div class="eyebrow">Ton site, à portée de main</div>
+        <h2>À chaque occasion,<br><em>son lien.</em></h2>
+      </div>
+      <p>Choisis la page qui correspond à ton contact. Touche son titre pour la voir, copie son adresse ou partage-la directement depuis ton téléphone.</p>
+    </div>
+
+    <nav class="gift-nav" aria-label="Accès rapide aux catégories">
+      <a href="#solo">Yves en solo</a>
+      <a href="#fetes">Fêtes et séjours</a>
+      <a href="#duo">Frédéric &amp; Israël</a>
+    </nav>
+
+    <section class="gift-section" id="solo" aria-labelledby="solo-title">
+      <h2 id="solo-title">Yves en solo</h2>
+      <div class="gift-links">
+        <article class="gift-card" data-theme="noir-or">
+          <h3>
+            <a class="page-link" href="/">
+              Mister Twin <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/</span>
+            </a>
+          </h3>
+          <p>Pour un premier contact qui veut découvrir ta voix, tes vidéos et toutes tes prestations de crooner et DJ.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Mister Twin" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Mister Twin">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="noir-or">
+          <h3>
+            <a class="page-link" href="/restaurants/">
+              Restaurants &amp; hôtels <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/restaurants</span>
+            </a>
+          </h3>
+          <p>Aux restaurateurs, hôteliers et responsables de bars qui cherchent une ambiance live pour un dîner ou des soirées régulières.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Restaurants et hôtels" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Frestaurants%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Restaurants et hôtels">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="velours-champagne">
+          <h3>
+            <a class="page-link" href="/mariages/">
+              Mariages &amp; privé <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/mariages</span>
+            </a>
+          </h3>
+          <p>Aux futurs mariés et wedding planners qui veulent du jazz au cocktail, des musiciens live ou un DJ pour la soirée.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Mariages et privé" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fmariages%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Mariages et privé">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="ivoire-doux">
+          <h3>
+            <a class="page-link" href="/seniors/">
+              Établissements seniors <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/seniors</span>
+            </a>
+          </h3>
+          <p>Aux directions d’EHPAD, équipes d’animation, résidences seniors, CCAS et mairies. Pense à leur signaler la fiche A4 et les forfaits anniversaires.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Établissements seniors" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fseniors%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Établissements seniors">Partager</a>
+          </div>
+        </article>
+      </div>
     </section>
-    <section>
-      <h2>Fêtes et séjours</h2>
-      <article>
-        <a href="/simha/">Simhas ↗<span>mistertwin.com/simha</span></a>
-        <p>Aux familles et organisateurs de la communauté juive qui hésitent encore entre plusieurs formules en France ou en Israël.</p>
-        <button type="button" aria-label="Copier le lien vers Simhas">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/mariage-juif/">Mariage juif ↗<span>mistertwin.com/mariage-juif</span></a>
-        <p>Aux couples et organisateurs qui préparent le henné, la houppa et la soirée dansante.</p>
-        <button type="button" aria-label="Copier le lien vers Mariage juif">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/barmitzva/">Bar et bat-mitsva ↗<span>mistertwin.com/barmitzva</span></a>
-        <p>Aux parents qui souhaitent réunir ados, famille et amis sur la piste.</p>
-        <button type="button" aria-label="Copier le lien vers Bar et bat-mitsva">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/croisieres/">Croisières et séjours ↗<span>mistertwin.com/croisieres</span></a>
-        <p>Aux agences, responsables de programmes casher et organisateurs de séjours de Pessah, d’été ou de ski.</p>
-        <button type="button" aria-label="Copier le lien vers Croisières et séjours">Copier le lien</button>
-      </article>
+
+    <section class="gift-section" id="fetes" aria-labelledby="fetes-title">
+      <h2 id="fetes-title">Fêtes et séjours</h2>
+      <div class="gift-links">
+        <article class="gift-card" data-theme="saphir-royal">
+          <h3>
+            <a class="page-link" href="/simha/">
+              Simhas <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/simha</span>
+            </a>
+          </h3>
+          <p>Aux familles et organisateurs de la communauté juive qui souhaitent découvrir vos formules en France et en Israël.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Simhas" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fsimha%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Simhas">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="saphir-royal">
+          <h3>
+            <a class="page-link" href="/mariage-juif/">
+              Mariage juif <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/mariage-juif</span>
+            </a>
+          </h3>
+          <p>Aux couples et organisateurs qui préparent le henné, la houppa, la hora et la soirée dansante.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Mariage juif" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fmariage-juif%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Mariage juif">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="saphir-royal">
+          <h3>
+            <a class="page-link" href="/barmitzva/">
+              Bar &amp; bat-mitsva <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/barmitzva</span>
+            </a>
+          </h3>
+          <p>Aux parents qui souhaitent réunir les ados, la famille et les amis sur la piste de danse.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Bar et bat-mitsva" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fbarmitzva%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Bar et bat-mitsva">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="saphir-royal">
+          <h3>
+            <a class="page-link" href="/croisieres/">
+              Croisières &amp; séjours <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/croisieres</span>
+            </a>
+          </h3>
+          <p>Aux agences, responsables de programmes casher et organisateurs de séjours de Pessah, d’été ou de ski.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Croisières et séjours" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fcroisieres%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Croisières et séjours">Partager</a>
+          </div>
+        </article>
+      </div>
     </section>
-    <section>
-      <h2>Avec Frédéric et en Israël</h2>
-      <article>
-        <a href="/twins/">Les Twin Brothers ↗<span>mistertwin.com/twins</span></a>
-        <p>Aux clients qui veulent vous voir et vous entendre ensemble, avec ou sans musiciens.</p>
-        <button type="button" aria-label="Copier le lien vers Les Twin Brothers">Copier le lien</button>
-      </article>
-      <article>
-        <a href="/israel/">Événements en Israël ↗<span>mistertwin.com/israel</span></a>
-        <p>Aux familles francophones qui veulent comparer Frédéric sur place, ta venue en Israël et le duo.</p>
-        <button type="button" aria-label="Copier le lien vers Événements en Israël">Copier le lien</button>
-      </article>
+
+    <section class="gift-section" id="duo" aria-labelledby="duo-title">
+      <h2 id="duo-title">Avec Frédéric et en Israël</h2>
+      <div class="gift-links">
+        <article class="gift-card" data-theme="saphir-royal">
+          <h3>
+            <a class="page-link" href="/twins/">
+              Les Twin Brothers <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/twins</span>
+            </a>
+          </h3>
+          <p>Aux clients qui veulent vous voir et vous entendre ensemble, sur scène, avec ou sans musiciens.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Les Twin Brothers" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Ftwins%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Les Twin Brothers">Partager</a>
+          </div>
+        </article>
+        <article class="gift-card" data-theme="saphir-royal">
+          <h3>
+            <a class="page-link" href="/israel/">
+              Événements en Israël <span class="page-arrow" aria-hidden="true">↗</span>
+              <span class="page-address">mistertwin.com/israel</span>
+            </a>
+          </h3>
+          <p>Aux familles francophones qui veulent comparer Frédéric sur place, ta venue en Israël et le duo.</p>
+          <div class="page-actions">
+            <button type="button" class="copy-link" aria-label="Copier le lien vers Événements en Israël" hidden>Copier le lien</button>
+            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fisrael%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Événements en Israël">Partager</a>
+          </div>
+        </article>
+      </div>
     </section>
+
+    <div class="gift-reminder">
+      <p>Garde cette page dans tes favoris pour retrouver tous tes liens à tout moment.</p>
+      <a href="#haut">Retour en haut ↑</a>
+    </div>
   </main>
-  <script>
-    document.querySelectorAll('button').forEach(button => {
-      button.addEventListener('click', async () => {
-        const path = button.closest('article').querySelector('a').getAttribute('href');
-        const url = 'https://mistertwin.com' + path;
-        try {
-          await navigator.clipboard.writeText(url);
-          button.textContent = 'Lien copié ✓';
-          setTimeout(() => button.textContent = 'Copier le lien', 2000);
-        } catch {
-          window.prompt('Copie ce lien pour le partager', url);
-        }
-      });
-    });
-  </script>
+
+  <footer class="gift-footer">
+    <div class="gift-wrap">
+      <span class="footer-star" aria-hidden="true">✦</span>
+      <p>À toi de jouer, tonton.</p>
+      <span>Ton neveu Kévin ♥</span>
+    </div>
+  </footer>
+
+  <div class="gift-confetti" aria-hidden="true"></div>
+  <div class="gift-feedback" role="status" aria-live="polite" aria-atomic="true"></div>
 </body>
 </html>
