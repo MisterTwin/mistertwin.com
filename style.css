@@ -706,48 +706,91 @@ ul {
 }
 
 /* ==========================================================================
-   Interactive 2-Act Switcher
+   Interactive 2-Act Switcher (Sliding Gold Pill + Atmospheric Shift)
    ========================================================================== */
+.act-stage-section {
+  transition: background 0.45s ease;
+}
+
+.act-stage-section[data-active-act="acte1"] {
+  background:
+    radial-gradient(ellipse 68% 55% at 22% 18%, rgba(201, 164, 97, 0.10), transparent 62%),
+    var(--bg-alt);
+}
+
+.act-stage-section[data-active-act="acte2"] {
+  background:
+    radial-gradient(ellipse 72% 58% at 78% 20%, rgba(168, 85, 247, 0.11), transparent 62%),
+    radial-gradient(ellipse 52% 48% at 18% 85%, rgba(201, 164, 97, 0.08), transparent 60%),
+    #13111A;
+}
+
 .act-switcher {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  max-width: 680px;
+  gap: 0;
+  max-width: 640px;
   margin: 0 auto 28px;
-  padding: 6px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background-color: var(--bg);
+  padding: 5px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 164, 97, 0.48);
+  background-color: #241E17;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.55), 0 10px 26px rgba(0, 0, 0, 0.34);
+}
+
+.act-thumb {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: calc(50% - 5px);
+  height: calc(100% - 10px);
+  border-radius: 999px;
+  background: linear-gradient(120deg, #C9A461, #EED397);
+  box-shadow: 0 6px 18px rgba(201, 164, 97, 0.38);
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.act-switcher[data-act-state="acte2"] .act-thumb {
+  transform: translateX(100%);
 }
 
 .act-tab {
+  position: relative;
+  z-index: 2;
   background: transparent;
-  border: 1px solid transparent;
-  border-radius: 7px;
-  padding: 13px 18px;
-  color: var(--text-muted);
-  text-align: left;
-  transition: all 0.22s ease;
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 20px;
+  color: #D4C8B8;
+  text-align: center;
+  transition: color 0.24s ease;
+}
+
+.act-tab:hover {
+  color: #FFF8EB;
 }
 
 .act-tab strong {
   display: block;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: inherit;
+  line-height: 1.2;
 }
 
 .act-tab small {
   display: block;
   font-size: 0.76rem;
-  opacity: 0.8;
-  margin-top: 2px;
+  opacity: 0.84;
+  margin-top: 3px;
 }
 
 .act-tab.active {
-  background-color: var(--accent);
+  background: transparent;
   color: var(--accent-ink);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+  box-shadow: none;
 }
 
 .act-panel {
@@ -757,6 +800,40 @@ ul {
   border-radius: 16px;
   padding: 36px;
   box-shadow: var(--shadow);
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.act-panel[data-act-panel="acte1"] {
+  background:
+    radial-gradient(ellipse 72% 62% at 14% 16%, rgba(201, 164, 97, 0.16), transparent 62%),
+    #1C1712;
+  border-color: rgba(201, 164, 97, 0.48);
+}
+
+.act-panel[data-act-panel="acte2"] {
+  background:
+    radial-gradient(ellipse 75% 65% at 86% 18%, rgba(168, 85, 247, 0.16), transparent 58%),
+    radial-gradient(ellipse 55% 55% at 14% 86%, rgba(201, 164, 97, 0.14), transparent 60%),
+    #171522;
+  border-color: rgba(229, 201, 143, 0.62);
+  box-shadow: 0 26px 64px rgba(10, 6, 28, 0.58);
+}
+
+.act-next-link {
+  align-self: flex-start;
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  color: var(--accent-light);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.act-next-link:hover {
+  color: #FFF3D1;
 }
 
 .act-panel.active {
@@ -1751,9 +1828,20 @@ ul {
   .grid-4,
   .video-grid,
   .tech-grid,
-  .form-grid,
-  .act-switcher {
+  .form-grid {
     grid-template-columns: 1fr;
+  }
+
+  .act-tab {
+    padding: 10px 10px;
+  }
+
+  .act-tab strong {
+    font-size: 0.8rem;
+  }
+
+  .act-tab small {
+    font-size: 0.68rem;
   }
 
   .footer-top {

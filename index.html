@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261220d">
+  <link rel="stylesheet" href="style.css?v=20261220e">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="a69149e6-4d6e-4998-9556-5f0b90dcd481"></script>
   <script type="application/ld+json">
   {
@@ -195,23 +195,24 @@
     </section>
 
     <!-- Interactive 2-Act Concept -->
-    <section class="section section-alt" id="concept">
+    <section class="section section-alt act-stage-section" id="concept" data-active-act="acte1">
       <div class="container">
         <div class="section-head centered">
-          <div class="eyebrow center">La Formule Signature</div>
+          <div class="eyebrow center">La Formule Signature • Basculez pour comparer</div>
           <h2>Un seul artiste, <em>deux atmosphères</em> maîtrisées</h2>
           <p>Fini le choix entre un chanteur trop calme qui endort la salle et un DJ impersonnel pendant le dîner. Yves dose la voix, le volume et le tempo en fonction de votre clientèle.</p>
         </div>
 
         <div data-act-group>
-          <div class="act-switcher" role="tablist" aria-label="Les deux temps d’une soirée">
+          <div class="act-switcher" role="tablist" aria-label="Les deux temps d’une soirée" data-act-state="acte1">
+            <span class="act-thumb" aria-hidden="true"></span>
             <button type="button" class="act-tab active" role="tab" aria-selected="true" data-act-target="acte1">
-              <strong>Acte I • Apéritif &amp; Dîner</strong>
-              <small>Crooner, Jazz, Lounge &amp; Velvet Soul</small>
+              <strong>Acte I • Dîner Crooner</strong>
+              <small>19h30 – 21h45 • Jazz &amp; Lounge</small>
             </button>
             <button type="button" class="act-tab" role="tab" aria-selected="false" data-act-target="acte2">
-              <strong>Acte II • Fin de Repas &amp; Dancefloor</strong>
-              <small>Soul, Funk, Années 80 &amp; Relais DJ</small>
+              <strong>Acte II • Dancefloor &amp; DJ</strong>
+              <small>22h00+ • Soul, 80s &amp; Mix</small>
             </button>
           </div>
 
@@ -249,6 +250,7 @@
                 <div class="energy-bar"><span style="width:40%"></span></div>
               </div>
               <p style="font-size:0.86rem;border-top:1px solid var(--border);padding-top:14px;">Idéal pour les <strong>restaurants chics</strong>, terrasses d’été, bars lounge, vins d’honneur et dîners d’hôtels.</p>
+              <button type="button" class="act-next-link" data-act-jump="acte2">Découvrir l’Acte II (22h00 • Dancefloor &amp; DJ) →</button>
             </div>
           </div>
 
@@ -286,6 +288,7 @@
                 <div class="energy-bar"><span style="width:92%"></span></div>
               </div>
               <p style="font-size:0.86rem;border-top:1px solid var(--border);padding-top:14px;">Plébiscité pour les <strong>brasseries festives</strong>, soirées à thème, anniversaires, réveillons et fins de mariages.</p>
+              <button type="button" class="act-next-link" data-act-jump="acte1">← Revenir à l’Acte I (19h30 • Dîner Crooner)</button>
             </div>
           </div>
         </div>
@@ -644,6 +647,6 @@
     <a href="https://wa.me/33615049082?text=Bonjour%20Yves%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-umami-event="whatsapp-click">WhatsApp / Réserver</a>
   </div>
 
-  <script src="script.js?v=20261220b"></script>
+  <script src="script.js?v=20261220c"></script>
 </body>
 </html>

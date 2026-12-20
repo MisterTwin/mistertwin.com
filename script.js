@@ -37,21 +37,37 @@
     });
   }
 
-  // 3. Interactive 2-Act Switcher
+  // 3. Interactive 2-Act Switcher (Sliding Pill + Atmospheric Section Shift)
   document.querySelectorAll("[data-act-group]").forEach((group) => {
+    const switcher = group.querySelector(".act-switcher");
+    const section = group.closest("[data-active-act]");
     const tabs = group.querySelectorAll("[data-act-target]");
     const panels = group.querySelectorAll("[data-act-panel]");
+
+    const setAct = (target) => {
+      if (!target) return;
+      if (switcher) switcher.setAttribute("data-act-state", target);
+      if (section) section.setAttribute("data-active-act", target);
+      tabs.forEach((t) => {
+        const active = t.getAttribute("data-act-target") === target;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      panels.forEach((p) => {
+        p.classList.toggle("active", p.getAttribute("data-act-panel") === target);
+      });
+    };
+
     tabs.forEach((tab) => {
       tab.addEventListener("click", () => {
-        const target = tab.getAttribute("data-act-target");
-        tabs.forEach((t) => {
-          const active = t === tab;
-          t.classList.toggle("active", active);
-          t.setAttribute("aria-selected", String(active));
-        });
-        panels.forEach((p) => {
-          p.classList.toggle("active", p.getAttribute("data-act-panel") === target);
-        });
+        setAct(tab.getAttribute("data-act-target"));
+      });
+    });
+
+    group.querySelectorAll("[data-act-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        setAct(btn.getAttribute("data-act-jump"));
+        if (switcher) switcher.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
     });
   });
