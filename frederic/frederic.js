@@ -15,15 +15,16 @@
       brandName: "FRÉDÉRIC AZOULAY",
       brandSub: "DJ Live • Chanteur • Israël",
       navEvents: "Simhas",
+      navVideos: "Vidéos",
       navFormulas: "Formules",
       navValues: "Traditions",
       navCities: "Israël",
       navContact: "Contact",
       headerCta: "WhatsApp",
-      originBadge: "100 % sur place en Israël • 054-909-3496",
+      originBadge: "Installé en Israël depuis 2008 • 054-909-3496",
       heroEyebrow: "Jérusalem • Netanya • Tel-Aviv • Ashdod • Ashkelon • Tout Israël",
       heroH1: "Votre Simha en Israël : <em>l’énergie d’un DJ Live</em>, la voix d’un chanteur &amp; l’âme de nos traditions.",
-      heroLead: "Plus de <strong>30 ans d’expérience</strong> (co-fondateur des <strong>Twin Brothers</strong>). DJ, chanteur et animateur trilingue installé en Israël — de l’émotion d’une <strong>Houppa chantée en live</strong> jusqu’à un dancefloor enflammé, dans le plein respect de nos valeurs.",
+      heroLead: "Sur scène depuis <strong>1992</strong> (co-fondateur des <strong>Twin Brothers</strong>) et installé en Israël depuis <strong>2008</strong>. DJ, chanteur et animateur trilingue — de l’émotion d’une <strong>Houppa chantée en live</strong> jusqu’à un dancefloor enflammé : <em>la garantie d’une soirée inoubliable</em>.",
       heroWaBtn: "WhatsApp Direct • 054-909-3496",
       heroCallBtn: "Appeler • 054-909-3496",
       badge1: "DJ Live + Chant + Animation FR / HE / EN",
@@ -48,6 +49,29 @@
       ev4Title: "Galas Casher, Piano-Bar & Karaoké",
       ev4Desc: "Soirées communautaires Lemehadrin, Les Nuits Musicales & Piano-Bar à Netanya (Néomi), galas à Ashdod, Ashkelon & Rishon Letzion, +54 000 titres karaoké.",
 
+      videosEyebrow: "En Images & En Live",
+      videosH2: "Ambiances réelles <em>en Israël</em>",
+      videosSub: "Cliquez sur un extrait pour découvrir l’énergie de la piste, la voix en live et les moments de simha captés sur sa chaîne YouTube.",
+      v1Tag: "Dancefloor Simha",
+      v1Title: "Ambiance Dancefloor & Bar-Mitzva",
+      v1Desc: "Énergie maximale sur la piste : « La garantie d’une soirée inoubliable » (מובטח לכם ערב בלתי נשכח).",
+      v2Tag: "Chant Live",
+      v2Title: "My Way — Chant Live au Micro",
+      v2Desc: "La touche vocale crooner de Frédéric devant sa cabine DJ : classe et émotion.",
+      v3Tag: "Simhat Torah • Ofra",
+      v3Title: "Hakafot Shniyot à Ofra",
+      v3Desc: "Fête communautaire de Simhat Torah en Israël : joie, ferveur et communion.",
+      v4Tag: "Jérusalem • Bar-Mitzva",
+      v4Title: "Bar-Mitzva face aux Pierres de Jérusalem",
+      v4Desc: "Célébration en plein air, émotion familiale et joie traditionnelle en Terre d’Israël.",
+      v5Tag: "Henné & Oriental",
+      v5Title: "Soirée Henné — DJ Live & Chanteur",
+      v5Desc: "Rythmes marocains, tunisiens, orientaux et ambiance de fête familiale.",
+      v6Tag: "Mariage & Houppa",
+      v6Title: "Réussir votre Mariage en Israël",
+      v6Desc: "De la Houppa aux derniers rappels : un show musical complet en solo ou avec musiciens.",
+      videosMoreBtn: "Voir toute la chaîne YouTube (@azoulayfrederic) ↗",
+
       formulasEyebrow: "Formules à la Carte en Israël",
       formulasH2: "Solo DJ Live, <em>avec musiciens</em> ou en duo",
       f1Badge: "Formule Phare",
@@ -57,8 +81,8 @@
       f1Li2: "Chant live (Houppa, dîner, piano-bar, hits festifs)",
       f1Li3: "Contact direct en Israël, zéro frais d’avion",
       f2Badge: "Live Sur Mesure",
-      f2Title: "DJ Live + Musiciens Israéliens",
-      f2Desc: "Sublimez votre réception avec la formule DJ Live accompagnée de musiciens professionnels basés en Israël, choisis selon l’ambiance souhaitée.",
+      f2Title: "DJ Live + Musiciens & Chanteurs à la carte",
+      f2Desc: "Sublimez votre réception avec la formule DJ Live accompagnée de musiciens et chanteurs professionnels basés en Israël, choisis selon l’ambiance souhaitée.",
       f2Li1: "Saxophoniste live (cocktail, dîner & dancefloor)",
       f2Li2: "Violoniste (Houppa, entrée des mariés & oriental)",
       f2Li3: "Darbouka / percussions, clavier ou guitare",
@@ -73,7 +97,7 @@
       tradH2: "Tradition juive &amp; sens de la fête, <em>en toute élégance</em>",
       tradSub: "Animer une simha en Israël demande bien plus qu’une playlist : c’est connaître les moments sacrés, respecter les valeurs de chaque famille et unir tous les invités.",
       t1Title: "Respect total de Chabbat & des fêtes",
-      t1Desc: "Prestations en semaine, Motzaei Chabbat, Hol HaMoed, Hanoucca, Pourim, Lag BaOmer et Yom HaAtsmaout — dans le respect strict des horaires et traditions.",
+      t1Desc: "Prestations en semaine, Motzaei Chabbat, Hol HaMoed, Hakafot Shniyot (Simhat Torah), Hanoucca, Pourim, Lag BaOmer et Yom HaAtsmaout — dans le respect strict des horaires et traditions.",
       t2Title: "Adapté à chaque niveau (mixte ou séparé / Mehadrin)",
       t2Desc: "Habitué des réceptions familiales, traditionnelles comme des galas casher Lemehadrin (Rav Mahfoud, Rav Landau, Rabanout) : piste séparée (Mehitsa) ou mixte, répertoire choisi avec soin.",
       t3Title: "Pont culturel France • Israël • Anglo",
@@ -81,10 +105,10 @@
       repTitle: "Un répertoire 100 % sur mesure",
       repSub: "Construit avec vous avant le jour J et ajusté en direct à l’énergie de la piste :",
       g1: "Hassidique & Hora",
-      g2: "Mizrahi & Hits Israéliens",
-      g3: "Houppa & Piyoutim",
+      g2: "Mizrahi Dati & Ishay Ribo",
+      g3: "Houppa, Vezakeni & Piyoutim",
       g4: "Oriental & Henné",
-      g5: "Variété Française",
+      g5: "Crooner & Variété Française",
       g6: "Disco / Funk / Années 80",
       g7: "Pop & Club International",
       g8: "Piano-Bar & Lounge",
@@ -119,6 +143,9 @@
       cardMailTitle: "Email Direct",
       cardMailSub: "fredericazoulay@hotmail.com",
       cardMailBadge: "Email",
+      cardYtTitle: "Chaîne YouTube Officielle",
+      cardYtSub: "@azoulayfrederic — Extraits Live & Simhas",
+      cardYtBadge: "YouTube",
       cardIgTitle: "Instagram Officiel",
       cardIgSub: "@frederic.azoulay — Reels & Galas",
       cardIgBadge: "Instagram",
@@ -164,7 +191,7 @@
       footerTagline: "DJ Live, chanteur et animateur trilingue en Israël — plus de 30 ans d’expérience pour vos mariages, bar-mitzvahs, hennés et galas communautaires.",
       footerCol1: "Contact Direct Israël",
       footerCol2: "France & Les Twin Brothers",
-      footerFranceLink: "Événements en France & Duo Twin Brothers →",
+      footerFranceLink: "Événements en France, Suisse & Duo Twin Brothers →",
       footerIsraelDualLink: "Page Israël (Duo Twin Brothers & Musiciens)",
       footerIgArchive: "Instagram Archives (@azoulay.frederic)",
       footerCopyText: "2026 Frédéric Azoulay — DJ Live Israël",
@@ -201,15 +228,16 @@
       brandName: "FRÉDÉRIC AZOULAY",
       brandSub: "Live DJ • Singer • Israel",
       navEvents: "Events",
+      navVideos: "Videos",
       navFormulas: "Packages",
       navValues: "Traditions",
       navCities: "Israel",
       navContact: "Contact",
       headerCta: "WhatsApp",
-      originBadge: "Based locally in Israel • 054-909-3496",
+      originBadge: "Based in Israel since 2008 • 054-909-3496",
       heroEyebrow: "Jerusalem • Netanya • Tel Aviv • Ashdod • Ashkelon • Nationwide",
       heroH1: "Your Simcha in Israel: <em>Live DJ Energy</em>, Soulful Vocals &amp; Authentic Jewish Spirit.",
-      heroLead: "Over <strong>30 years on stage</strong> (co-founder of <strong>Les Twin Brothers</strong>). Trilingual DJ, live singer &amp; MC based in Israel — from heartfelt <strong>live Chuppa singing</strong> to a packed dancefloor, honoring your traditions.",
+      heroLead: "On stage since <strong>1992</strong> (co-founder of <strong>Les Twin Brothers</strong>) and based in Israel since <strong>2008</strong>. Trilingual DJ, live vocalist &amp; MC — from heartfelt <strong>live Chuppa singing</strong> to a packed dancefloor: <em>the guarantee of an unforgettable celebration</em>.",
       heroWaBtn: "WhatsApp Direct • 054-909-3496",
       heroCallBtn: "Call Israel • 054-909-3496",
       badge1: "Live DJ + Vocals + MC (EN / HE / FR)",
@@ -234,6 +262,29 @@
       ev4Title: "Kosher Galas, Piano-Bar & Karaoke",
       ev4Desc: "Mehadrin community galas, Les Nuits Musicales & weekly Piano-Bar in Netanya, Ashdod & Ashkelon Marina evenings, plus 54,000+ multilingual karaoke tracks.",
 
+      videosEyebrow: "Watch & Listen Live",
+      videosH2: "Real moments <em>across Israel</em>",
+      videosSub: "Click any clip to experience the dancefloor energy, live vocals, and simcha atmosphere straight from Frédéric’s YouTube channel.",
+      v1Tag: "Simcha Dancefloor",
+      v1Title: "Bar Mitzvah & Dancefloor Energy",
+      v1Desc: "Peak celebration energy on the dancefloor — guaranteed unforgettable night.",
+      v2Tag: "Live Vocals",
+      v2Title: "My Way — Live Crooner Vocals",
+      v2Desc: "Frédéric’s warm live voice right from his DJ booth: timeless style and emotion.",
+      v3Tag: "Simchat Torah • Ofra",
+      v3Title: "Hakafot Shniyot in Ofra",
+      v3Desc: "Community Simchat Torah celebration in Israel: pure joy, energy, and unity.",
+      v4Tag: "Jerusalem • Bar Mitzvah",
+      v4Title: "Bar Mitzvah by Jerusalem Stone Walls",
+      v4Desc: "Outdoor family celebration filled with warmth and authentic Israeli simcha spirit.",
+      v5Tag: "Henna & Oriental",
+      v5Title: "Henna Night — Live DJ & Vocalist",
+      v5Desc: "Moroccan, Tunisian, Sephardic & Oriental rhythms for vibrant family celebrations.",
+      v6Tag: "Wedding & Chuppa",
+      v6Title: "Your Wedding in Israel — DJ & Singer",
+      v6Desc: "From live Chuppa moments to the final encore, solo or with live musicians.",
+      videosMoreBtn: "Watch all clips on YouTube (@azoulayfrederic) ↗",
+
       formulasEyebrow: "Custom Packages in Israel",
       formulasH2: "Solo Live DJ, <em>with Live Musicians</em> or Twin Duo",
       f1Badge: "Signature Formula",
@@ -243,8 +294,8 @@
       f1Li2: "Live vocals (Chuppa, dinner lounge, party classics)",
       f1Li3: "Local Israel booking — zero flight costs",
       f2Badge: "Bespoke Live Band",
-      f2Title: "Live DJ + Israeli Musicians",
-      f2Desc: "Elevate your event by pairing Frédéric’s Live DJ & vocal set with top local Israeli session musicians chosen specifically for your celebration.",
+      f2Title: "Live DJ + Musicians & Singers à la carte",
+      f2Desc: "Elevate your event by pairing Frédéric’s Live DJ & vocal set with top local Israeli musicians and guest singers chosen for your celebration.",
       f2Li1: "Live Saxophonist (cocktail, dinner & dancefloor)",
       f2Li2: "Violinist (Chuppa ceremony, entrance & Oriental)",
       f2Li3: "Darbuka / percussion, keyboard or guitar",
@@ -259,7 +310,7 @@
       tradH2: "Jewish tradition &amp; celebration, <em>with style and heart</em>",
       tradSub: "Leading a simcha in Israel takes far more than pressing play — it means honoring sacred moments, respecting each family’s values, and bringing every guest to the dancefloor.",
       t1Title: "Full respect for Shabbat & Jewish holidays",
-      t1Desc: "Available weekdays, Motzaei Shabbat, Chol HaMoed, Chanukah, Purim, Lag BaOmer & Yom HaAtzmaut — strictly aligned with Shabbat and Yom Tov times.",
+      t1Desc: "Available weekdays, Motzaei Shabbat, Chol HaMoed, Hakafot Shniyot (Simchat Torah), Chanukah, Purim, Lag BaOmer & Yom HaAtzmaut — strictly aligned with Shabbat and Yom Tov times.",
       t2Title: "Tailored to your observance (Mixed or Separate / Mehadrin)",
       t2Desc: "Experienced with traditional, religious, and Mehadrin kosher galas (Rav Mahfoud, Rav Landau, Rabbanut): separate dancefloor (Mechitza) or mixed, with thoughtfully curated songs.",
       t3Title: "Cultural bridge: Israel • France • Anglo",
@@ -267,10 +318,10 @@
       repTitle: "100% Custom Music Repertoire",
       repSub: "Planned with your family before the big day and read live from the crowd’s energy:",
       g1: "Chassidic & Hora",
-      g2: "Mizrahi & Israeli Hits",
-      g3: "Chuppa & Piyutim",
+      g2: "Religious Mizrahi & Ishay Ribo",
+      g3: "Chuppa, Vezakeni & Piyutim",
       g4: "Oriental & Henna",
-      g5: "French Classics",
+      g5: "Crooner & French Classics",
       g6: "Disco / Funk / 80s",
       g7: "International Pop & Club",
       g8: "Piano-Bar & Lounge",
@@ -305,6 +356,9 @@
       cardMailTitle: "Direct Email",
       cardMailSub: "fredericazoulay@hotmail.com",
       cardMailBadge: "Email",
+      cardYtTitle: "Official YouTube Channel",
+      cardYtSub: "@azoulayfrederic — Live Clips & Simchas",
+      cardYtBadge: "YouTube",
       cardIgTitle: "Official Instagram",
       cardIgSub: "@frederic.azoulay — Reels & Galas",
       cardIgBadge: "Instagram",
@@ -350,7 +404,7 @@
       footerTagline: "Live DJ, vocalist & trilingual MC based in Israel — 30+ years of experience for Jewish weddings, Bar/Bat Mitzvahs, Hennas and community galas.",
       footerCol1: "Direct Israel Contact",
       footerCol2: "France & Les Twin Brothers",
-      footerFranceLink: "Events in France & Twin Brothers Duo →",
+      footerFranceLink: "Events in France, Switzerland & Twin Brothers Duo →",
       footerIsraelDualLink: "Israel Page (Twin Brothers Duo & Musicians)",
       footerIgArchive: "Archive Instagram (@azoulay.frederic)",
       footerCopyText: "2026 Frédéric Azoulay — Live DJ Israel",
@@ -386,15 +440,16 @@
       brandName: "פרדריק אזולאי",
       brandSub: "דיג׳יי לייב • זמר • ישראל",
       navEvents: "שמחות",
+      navVideos: "סרטונים",
       navFormulas: "חבילות",
       navValues: "מסורת",
       navCities: "כל הארץ",
       navContact: "יצירת קשר",
       headerCta: "וואטסאפ",
-      originBadge: "זמין בכל הארץ • 054-909-3496",
+      originBadge: "פועל בישראל מאז 2008 • 054-909-3496",
       heroEyebrow: "ירושלים • נתניה • תל אביב • אשדוד • אשקלון • כל הארץ",
       heroH1: "השמחה שלכם בישראל: <em>אנרגיה של דיג׳יי לייב</em>, קול של זמר ונשמה יהודית אמיתית.",
-      heroLead: "למעלה מ-<strong>30 שנות ניסיון על הבמות</strong> (מייסד-שותף של <strong>Les Twin Brothers</strong>). דיג׳יי, זמר ומנחה תלת-לשוני בישראל — מההתרגשות של <strong>שירת חופה לייב</strong> ועד רחבת ריקודים סוחפת, מתוך כבוד מלא למסורת.",
+      heroLead: "על הבמות מאז <strong>1992</strong> (מייסד-שותף של <strong>Les Twin Brothers</strong>) ופועל בישראל מאז <strong>2008</strong>. דיג׳יי, זמר ומנחה תלת-לשוני — מההתרגשות של <strong>שירת חופה לייב</strong> ועד רחבה סוחפת: <em>מובטח לכם ערב בלתי נשכח</em>.",
       heroWaBtn: "וואטסאפ ישיר • 054-909-3496",
       heroCallBtn: "התקשרו • 054-909-3496",
       badge1: "דיג׳יי לייב + זמר + הנחיה עברית / צרפתית / אנגלית",
@@ -419,6 +474,29 @@
       ev4Title: "ערבי גאלה למהדרין, פיאנו-בר וקריוקי",
       ev4Desc: "ערבי גאלה קהילתיים כשרים למהדרין, ״לילות מוזיקליים״ וערבי פיאנו-בר בנתניה, מרינה אשקלון, אשדוד וראשון לציון — כולל מאגר של מעל 54,000 שירי קריוקי.",
 
+      videosEyebrow: "צפו והקשיבו בלייב",
+      videosH2: "רגעי שמחה אמיתיים <em>בישראל</em>",
+      videosSub: "לחצו על סרטון כדי להרגיש את האנרגיה ברחבה, את השירה בלייב ואת האווירה מתוך ערוץ היוטיוב של פרדריק.",
+      v1Tag: "רחבת ריקודים",
+      v1Title: "אנרגיה ברחבה ובר מצווה",
+      v1Desc: "מובטח לכם ערב בלתי נשכח — רחבה מלאה ושמחה אמיתית עד השעות הקטנות.",
+      v2Tag: "שירה בלייב",
+      v2Title: "My Way — שירה חיה במיקרופון",
+      v2Desc: "הקול החם של פרדריק בלייב מעמדת הדיג׳יי: קלאסיקה, סטייל והתרגשות.",
+      v3Tag: "שמחת תורה • עופרה",
+      v3Title: "הקפות שניות עופרה",
+      v3Desc: "שמחת תורה קהילתית אמיתית בישראל — אמונה, ריקודים ואחדות.",
+      v4Tag: "ירושלים • בר מצווה",
+      v4Title: "בר מצווה מול אבני ירושלים",
+      v4Desc: "חגיגה משפחתית מרגשת תחת כיפת השמיים באווירה ירושלמית אותנטית.",
+      v5Tag: "חינה ומזרחית",
+      v5Title: "ערב חינה — דיג׳יי וזמר לייב",
+      v5Desc: "מקצבים מרוקאיים, תוניסאיים ומזרחיים שמרימים את כל המשפחה.",
+      v6Tag: "חתונה וחופה",
+      v6Title: "חתונה בלתי נשכחת בישראל",
+      v6Desc: "מהחופה ועד הריקוד האחרון — סולו או בליווי נגנים וזמרים.",
+      videosMoreBtn: "לכל הסרטונים בערוץ היוטיוב (@azoulayfrederic) ↗",
+
       formulasEyebrow: "חבילות מוזיקליות בהתאמה אישית",
       formulasH2: "דיג׳יי וזמר סולו, <em>עם נגנים לייב</em> או בהרכב התאומים",
       f1Badge: "החבילה המובילה",
@@ -428,8 +506,8 @@
       f1Li2: "שירה חיה (חופה, קבלת פנים, פיאנו-בר ורחבת ריקודים)",
       f1Li3: "הזמנה ישירה בישראל — ללא עלויות טיסה",
       f2Badge: "לייב בהתאמה אישית",
-      f2Title: "דיג׳יי לייב + נגנים מהשורה הראשונה",
-      f2Desc: "שדרגו את השמחה עם שילוב של דיג׳יי לייב ונגנים ישראלים מנוסים לפי הסגנון והאווירה שתבחרו.",
+      f2Title: "דיג׳יי לייב + נגנים וזמרים בהתאמה אישית",
+      f2Desc: "שדרגו את השמחה עם שילוב של דיג׳יי לייב, נגנים וזמרים ישראלים מהשורה הראשונה לפי הסגנון שתבחרו.",
       f2Li1: "סקסופוניסט לייב (קבלת פנים, ארוחה ורחבה)",
       f2Li2: "כנר (חופה, סלואו וכניסה מרגשת)",
       f2Li3: "דרבוקה וכלי הקשה, קלידן או גיטריסט",
@@ -444,7 +522,7 @@
       tradH2: "מסורת יהודית ושמחת חיים, <em>בסטייל ובכבוד</em>",
       tradSub: "להרים שמחה בישראל זה הרבה מעבר לפלייליסט — זה להכיר את הרגעים הקדושים, לכבד את אורח החיים של כל משפחה ולאחד את כל האורחים על הרחבה.",
       t1Title: "שומר שבת ומועדי ישראל",
-      t1Desc: "פעילות בימי חול, מוצאי שבת, חול המועד, חנוכה, פורים, ל״ג בעומר ויום העצמאות — מתוך שמירה וכבוד מלא לזמני השבת והחג.",
+      t1Desc: "פעילות בימי חול, מוצאי שבת, חול המועד, הקפות שניות (שמחת תורה), חנוכה, פורים, ל״ג בעומר ויום העצמאות — מתוך שמירה וכבוד מלא לזמני השבת והחג.",
       t2Title: "התאמה מלאה לכל סגנון (מעורב או בהפרדה / מהדרין)",
       t2Desc: "ניסיון רב בשמחות דתיות, מסורתיות ובערבי גאלה בכשרויות מהודרות (הרב מחפוד, הרב לנדא, רבנות מהדרין): רחבה נפרדת עם מחיצה או מעורבת, ובחירת שירים קפדנית.",
       t3Title: "גשר תרבותי: ישראל • צרפת • אנגלו",
@@ -452,10 +530,10 @@
       repTitle: "רפרטואר 100% מותאם לכם",
       repSub: "נבנה יחד איתכם לפני האירוע ומתעדכן בזמן אמת לפי האנרגיה של הרחבה:",
       g1: "חסידי והורה",
-      g2: "מזרחית ולהיטים ישראליים",
-      g3: "חופה ופיוטים",
+      g2: "מזרחי דתי וישי ריבו",
+      g3: "חופה, וזכני ופיוטים",
       g4: "מרוקאית וחינה",
-      g5: "קלאסיקות צרפתיות",
+      g5: "קרונר וקלאסיקות צרפתיות",
       g6: "דיסקו / פאנק / שנות ה-80",
       g7: "פופ ודאנס בינלאומי",
       g8: "פיאנו-בר ולאונג׳",
@@ -490,6 +568,9 @@
       cardMailTitle: "דוא״ל ישיר",
       cardMailSub: "fredericazoulay@hotmail.com",
       cardMailBadge: "אימייל",
+      cardYtTitle: "ערוץ היוטיוב הרשמי",
+      cardYtSub: "@azoulayfrederic — קטעי לייב ושמחות",
+      cardYtBadge: "יוטיוב",
       cardIgTitle: "אינסטגרם רשמי",
       cardIgSub: "@frederic.azoulay — רילס וגאלה",
       cardIgBadge: "אינסטגרם",
@@ -535,7 +616,7 @@
       footerTagline: "דיג׳יי לייב, זמר ומנחה תלת-לשוני בישראל — מעל 30 שנות ניסיון לחתונות, בר ובת מצווה, חינה וערבי גאלה קהילתיים.",
       footerCol1: "יצירת קשר ישירה בישראל",
       footerCol2: "צרפת והרכב Les Twin Brothers",
-      footerFranceLink: "אירועים בצרפת והאחים התאומים ←",
+      footerFranceLink: "אירועים בצרפת, שווייץ והאחים התאומים ←",
       footerIsraelDualLink: "עמוד ישראל (הרכב האחים התאומים ונגנים)",
       footerIgArchive: "ארכיון אינסטגרם (@azoulay.frederic)",
       footerCopyText: "2026 פרדריק אזולאי — דיג׳יי לייב ישראל",
@@ -667,6 +748,60 @@
       if (e.key === "Escape" && mobileMenu.classList.contains("open")) setOpen(false);
     });
   }
+
+  // YouTube Lightbox Modal (youtube-nocookie.com)
+  const videoModal = document.createElement("div");
+  videoModal.id = "video-modal";
+  videoModal.className = "modal-backdrop";
+  videoModal.setAttribute("role", "dialog");
+  videoModal.setAttribute("aria-modal", "true");
+  videoModal.setAttribute("aria-label", "Video player");
+  videoModal.innerHTML =
+    '<div class="video-dialog">' +
+    '  <div class="modal-header">' +
+    '    <span class="modal-title" id="video-modal-title">Frédéric Azoulay — Live</span>' +
+    '    <button type="button" class="modal-close" data-close-video aria-label="Close">&times;</button>' +
+    "  </div>" +
+    '  <div class="video-iframe-wrap" id="video-modal-body"></div>' +
+    "</div>";
+  document.body.appendChild(videoModal);
+
+  const videoTitle = videoModal.querySelector("#video-modal-title");
+  const videoBody = videoModal.querySelector("#video-modal-body");
+
+  const openVideo = (videoId, title) => {
+    if (!videoId) return;
+    videoTitle.textContent = title || "Frédéric Azoulay — Live";
+    const iframe = document.createElement("iframe");
+    iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(videoId) + "?autoplay=1&rel=0&modestbranding=1";
+    iframe.title = videoTitle.textContent;
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    videoBody.innerHTML = "";
+    videoBody.appendChild(iframe);
+    videoModal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  };
+
+  const closeVideo = () => {
+    videoModal.classList.remove("open");
+    videoBody.innerHTML = "";
+    document.body.style.overflow = "";
+  };
+
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-video-id]");
+    if (trigger) {
+      e.preventDefault();
+      const titleKey = trigger.getAttribute("data-video-i18n");
+      const title = (titleKey && i18n[currentLang] && i18n[currentLang][titleKey]) || trigger.getAttribute("data-video-title") || "Frédéric Azoulay — Live";
+      openVideo(trigger.getAttribute("data-video-id"), title);
+      return;
+    }
+    if (e.target.closest("[data-close-video]") || e.target === videoModal) {
+      closeVideo();
+    }
+  });
 
   // Booking Configurator (Localized WhatsApp + Email with Webmail/Copy fallback)
   const form = document.getElementById("frederic-booking-form");
@@ -887,7 +1022,10 @@
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && pinModal.classList.contains("open")) closePinModal();
+    if (e.key === "Escape") {
+      if (videoModal.classList.contains("open")) closeVideo();
+      if (pinModal.classList.contains("open")) closePinModal();
+    }
   });
 
   const checkHashTrigger = () => {

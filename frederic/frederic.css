@@ -569,6 +569,26 @@ html[dir="rtl"] .brand-sub {
   gap: 12px;
 }
 
+.stage-play-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #FAEAAC;
+  background: linear-gradient(125deg, #D4AA46, #F7DC88);
+  color: var(--gold-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 10px 26px rgba(223, 183, 83, 0.36);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stage-play-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 14px 32px rgba(223, 183, 83, 0.52);
+}
+
 .stage-caption strong {
   display: block;
   font-family: var(--font-display);
@@ -770,6 +790,180 @@ html[dir="rtl"] .card-badge {
 
 .card-link:hover {
   text-decoration: underline;
+}
+
+/* ==========================================================================
+   Video Gallery & Lightbox
+   ========================================================================== */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  padding: 0;
+  color: inherit;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.video-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #030814;
+}
+
+.video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.42s ease;
+}
+
+.video-card:hover .video-thumb img {
+  transform: scale(1.05);
+}
+
+.video-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(4, 10, 24, 0.72) 0%, rgba(4, 10, 24, 0.12) 55%, rgba(4, 10, 24, 0.26) 100%);
+}
+
+.video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(125deg, #D4AA46, #F7DC88);
+  color: var(--gold-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease;
+}
+
+.video-card:hover .video-play {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.video-tag {
+  position: absolute;
+  inset-inline-start: 10px;
+  top: 10px;
+  z-index: 2;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background-color: rgba(5, 12, 27, 0.84);
+  border: 1px solid var(--border-strong);
+  color: var(--gold-bright);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+html[dir="rtl"] .video-tag {
+  letter-spacing: 0.01em;
+  font-size: 0.74rem;
+}
+
+.video-duration {
+  position: absolute;
+  inset-inline-end: 10px;
+  bottom: 10px;
+  z-index: 2;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0.78);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+}
+
+.video-meta {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.video-meta h3 {
+  font-size: 1.32rem;
+  color: var(--text);
+}
+
+.video-meta p {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.52;
+}
+
+.video-more-wrap {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.video-dialog {
+  width: 100%;
+  max-width: 920px;
+  border-radius: 14px;
+  background-color: var(--card);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.78);
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.video-iframe-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background-color: #000000;
+}
+
+.video-iframe-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* ==========================================================================
@@ -1335,7 +1529,8 @@ html[dir="rtl"] .footer-col h4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .grid-3 {
+  .grid-3,
+  .video-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1375,6 +1570,7 @@ html[dir="rtl"] .footer-col h4 {
   .grid-2,
   .grid-3,
   .grid-4,
+  .video-grid,
   .form-grid,
   .footer-grid {
     grid-template-columns: 1fr;

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="frederic.css?v=20261220">
+  <link rel="stylesheet" href="frederic.css?v=20261220b">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="a69149e6-4d6e-4998-9556-5f0b90dcd481"></script>
   <script type="application/ld+json">
   {
@@ -46,6 +46,7 @@
           "name": "Les Twin Brothers"
         },
         "sameAs": [
+          "https://www.youtube.com/@azoulayfrederic",
           "https://www.instagram.com/frederic.azoulay/",
           "https://www.instagram.com/azoulay.frederic/",
           "https://www.facebook.com/fredericazoulaydj/"
@@ -96,6 +97,7 @@
 
       <nav class="nav-links" aria-label="Navigation">
         <a href="#evenements" data-i18n="navEvents">Simhas</a>
+        <a href="#videos" data-i18n="navVideos">Vidéos</a>
         <a href="#formules" data-i18n="navFormulas">Formules</a>
         <a href="#traditions" data-i18n="navValues">Traditions</a>
         <a href="#villes" data-i18n="navCities">Israël</a>
@@ -121,6 +123,7 @@
   <div class="mobile-menu" aria-label="Mobile menu">
     <div class="mobile-menu-links">
       <a href="#evenements" data-i18n="navEvents">Simhas</a>
+      <a href="#videos" data-i18n="navVideos">Vidéos</a>
       <a href="#formules" data-i18n="navFormulas">Formules</a>
       <a href="#traditions" data-i18n="navValues">Traditions</a>
       <a href="#villes" data-i18n="navCities">Israël</a>
@@ -139,7 +142,7 @@
         <div class="bsd-row">
           <span class="origin-badge">
             <span class="origin-dot" aria-hidden="true"></span>
-            <span data-i18n="originBadge">100 % sur place en Israël • 054-909-3496</span>
+            <span data-i18n="originBadge">Installé en Israël depuis 2008 • 054-909-3496</span>
           </span>
           <span class="bsd-tag" lang="he" dir="rtl">בס״ד</span>
         </div>
@@ -148,7 +151,7 @@
           <div>
             <div class="eyebrow" data-i18n="heroEyebrow">Jérusalem • Netanya • Tel-Aviv • Ashdod • Ashkelon • Tout Israël</div>
             <h1 data-i18n-html="heroH1">Votre Simha en Israël : <em>l’énergie d’un DJ Live</em>, la voix d’un chanteur &amp; l’âme de nos traditions.</h1>
-            <p class="hero-lead" data-i18n-html="heroLead">Plus de <strong>30 ans d’expérience</strong> (co-fondateur des <strong>Twin Brothers</strong>). DJ, chanteur et animateur trilingue installé en Israël — de l’émotion d’une <strong>Houppa chantée en live</strong> jusqu’à un dancefloor enflammé, dans le plein respect de nos valeurs.</p>
+            <p class="hero-lead" data-i18n-html="heroLead">Sur scène depuis <strong>1992</strong> (co-fondateur des <strong>Twin Brothers</strong>) et installé en Israël depuis <strong>2008</strong>. DJ, chanteur et animateur trilingue — de l’émotion d’une <strong>Houppa chantée en live</strong> jusqu’à un dancefloor enflammé : <em>la garantie d’une soirée inoubliable</em>.</p>
 
             <div class="hero-actions">
               <a href="https://wa.me/972549093496" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-wa-quick data-umami-event="frederic-whatsapp-click" data-i18n="heroWaBtn">WhatsApp Direct • 054-909-3496</a>
@@ -170,12 +173,15 @@
                   <strong data-i18n="stageName">DJ Fred — Frédéric Azoulay</strong>
                   <span data-i18n="stageSub">from Les Twin Brothers • DJ Live &amp; Chanteur</span>
                 </div>
-                <div class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <button type="button" class="stage-play-btn" data-video-id="MuxEdxNmFZc" data-video-i18n="v1Title" aria-label="Voir un extrait live" data-umami-event="frederic-video-play">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg>
+                </button>
               </div>
             </div>
             <div class="stage-meta-strip">
               <a href="tel:+972549093496" class="stage-phone" data-umami-event="frederic-phone-click">+972 54-909-3496</a>
               <div class="stage-socials">
+                <a href="https://www.youtube.com/@azoulayfrederic" target="_blank" rel="noopener noreferrer" class="social-chip" data-umami-event="frederic-yt-click">YouTube</a>
                 <a href="https://www.instagram.com/frederic.azoulay/" target="_blank" rel="noopener noreferrer" class="social-chip" data-umami-event="frederic-ig-click">Instagram</a>
                 <a href="https://www.facebook.com/fredericazoulaydj/" target="_blank" rel="noopener noreferrer" class="social-chip" data-umami-event="frederic-fb-click">Facebook</a>
               </div>
@@ -222,8 +228,103 @@
       </div>
     </section>
 
+    <!-- VIDEOS LIVE (YOUTUBE @azoulayfrederic) -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="eyebrow center" data-i18n="videosEyebrow">En Images &amp; En Live</div>
+          <h2 data-i18n-html="videosH2">Ambiances réelles <em>en Israël</em></h2>
+          <p data-i18n="videosSub">Cliquez sur un extrait pour découvrir l’énergie de la piste, la voix en live et les moments de simha captés sur sa chaîne YouTube.</p>
+        </div>
+
+        <div class="video-grid">
+          <button type="button" class="video-card" data-video-id="MuxEdxNmFZc" data-video-i18n="v1Title" data-umami-event="frederic-video-play">
+            <div class="video-thumb">
+              <span class="video-tag" data-i18n="v1Tag">Dancefloor Simha</span>
+              <img src="https://i.ytimg.com/vi/MuxEdxNmFZc/hqdefault.jpg" alt="Frédéric Azoulay DJ — Soirée Bar-Mitzva en Israël" loading="lazy">
+              <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">1:53</span>
+            </div>
+            <div class="video-meta">
+              <h3 data-i18n="v1Title">Ambiance Dancefloor &amp; Bar-Mitzva</h3>
+              <p data-i18n="v1Desc">Énergie maximale sur la piste : « La garantie d’une soirée inoubliable » (מובטח לכם ערב בלתי נשכח).</p>
+            </div>
+          </button>
+
+          <button type="button" class="video-card" data-video-id="Bzi4-cHzD3w" data-video-i18n="v2Title" data-umami-event="frederic-video-play">
+            <div class="video-thumb">
+              <span class="video-tag" data-i18n="v2Tag">Chant Live</span>
+              <img src="https://i.ytimg.com/vi/Bzi4-cHzD3w/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Bzi4-cHzD3w/hqdefault.jpg';" alt="Frédéric Azoulay chante My Way en live" loading="lazy">
+              <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">3:23</span>
+            </div>
+            <div class="video-meta">
+              <h3 data-i18n="v2Title">My Way — Chant Live au Micro</h3>
+              <p data-i18n="v2Desc">La touche vocale crooner de Frédéric devant sa cabine DJ : classe et émotion.</p>
+            </div>
+          </button>
+
+          <button type="button" class="video-card" data-video-id="COZSceKL8Oo" data-video-i18n="v3Title" data-umami-event="frederic-video-play">
+            <div class="video-thumb">
+              <span class="video-tag" data-i18n="v3Tag">Simhat Torah • Ofra</span>
+              <img src="https://i.ytimg.com/vi/COZSceKL8Oo/hqdefault.jpg" alt="Hakafot Shniyot Ofra avec DJ Frédéric Azoulay" loading="lazy">
+              <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">0:55</span>
+            </div>
+            <div class="video-meta">
+              <h3 data-i18n="v3Title">Hakafot Shniyot à Ofra</h3>
+              <p data-i18n="v3Desc">Fête communautaire de Simhat Torah en Israël : joie, ferveur et communion.</p>
+            </div>
+          </button>
+
+          <button type="button" class="video-card" data-video-id="aQFVDcvmtDI" data-video-i18n="v4Title" data-umami-event="frederic-video-play">
+            <div class="video-thumb">
+              <span class="video-tag" data-i18n="v4Tag">Jérusalem • Bar-Mitzva</span>
+              <img src="https://i.ytimg.com/vi/aQFVDcvmtDI/hqdefault.jpg" alt="Bar-Mitzva en plein air à Jérusalem" loading="lazy">
+              <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">2:45</span>
+            </div>
+            <div class="video-meta">
+              <h3 data-i18n="v4Title">Bar-Mitzva face aux Pierres de Jérusalem</h3>
+              <p data-i18n="v4Desc">Célébration en plein air, émotion familiale et joie traditionnelle en Terre d’Israël.</p>
+            </div>
+          </button>
+
+          <button type="button" class="video-card" data-video-id="KtDAeXpcqo0" data-video-i18n="v5Title" data-umami-event="frederic-video-play">
+            <div class="video-thumb">
+              <span class="video-tag" data-i18n="v5Tag">Henné &amp; Oriental</span>
+              <img src="https://i.ytimg.com/vi/KtDAeXpcqo0/hqdefault.jpg" alt="Soirée Henné avec DJ Frédéric Azoulay" loading="lazy">
+              <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">2:06</span>
+            </div>
+            <div class="video-meta">
+              <h3 data-i18n="v5Title">Soirée Henné — DJ Live &amp; Chanteur</h3>
+              <p data-i18n="v5Desc">Rythmes marocains, tunisiens, orientaux et ambiance de fête familiale.</p>
+            </div>
+          </button>
+
+          <button type="button" class="video-card" data-video-id="qdHJdj4a_PM" data-video-i18n="v6Title" data-umami-event="frederic-video-play">
+            <div class="video-thumb">
+              <span class="video-tag" data-i18n="v6Tag">Mariage &amp; Houppa</span>
+              <img src="https://i.ytimg.com/vi/qdHJdj4a_PM/hqdefault.jpg" alt="Réussir votre mariage avec Frédéric Azoulay DJ et chanteur" loading="lazy">
+              <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">3:04</span>
+            </div>
+            <div class="video-meta">
+              <h3 data-i18n="v6Title">Réussir votre Mariage en Israël</h3>
+              <p data-i18n="v6Desc">De la Houppa aux derniers rappels : un show musical complet en solo ou avec musiciens.</p>
+            </div>
+          </button>
+        </div>
+
+        <div class="video-more-wrap">
+          <a href="https://www.youtube.com/@azoulayfrederic" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-umami-event="frederic-yt-click" data-i18n="videosMoreBtn">Voir toute la chaîne YouTube (@azoulayfrederic) ↗</a>
+        </div>
+      </div>
+    </section>
+
     <!-- FORMULAS -->
-    <section class="section" id="formules">
+    <section class="section section-alt" id="formules">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow" data-i18n="formulasEyebrow">Formules à la Carte en Israël</div>
@@ -244,8 +345,8 @@
 
           <article class="card">
             <span class="card-badge" data-i18n="f2Badge">Live Sur Mesure</span>
-            <h3 data-i18n="f2Title">DJ Live + Musiciens Israéliens</h3>
-            <p data-i18n="f2Desc">Sublimez votre réception avec la formule DJ Live accompagnée de musiciens professionnels basés en Israël, choisis selon l’ambiance souhaitée.</p>
+            <h3 data-i18n="f2Title">DJ Live + Musiciens &amp; Chanteurs à la carte</h3>
+            <p data-i18n="f2Desc">Sublimez votre réception avec la formule DJ Live accompagnée de musiciens et chanteurs professionnels basés en Israël, choisis selon l’ambiance souhaitée.</p>
             <ul class="check-list">
               <li data-i18n="f2Li1">Saxophoniste live (cocktail, dîner &amp; dancefloor)</li>
               <li data-i18n="f2Li2">Violoniste (Houppa, entrée des mariés &amp; oriental)</li>
@@ -268,7 +369,7 @@
     </section>
 
     <!-- TRADITIONS & REPERTOIRE -->
-    <section class="section section-alt" id="traditions">
+    <section class="section" id="traditions">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow" data-i18n="tradEyebrow">Identité &amp; Savoir-Faire</div>
@@ -282,7 +383,7 @@
               <div class="pillar-ico" aria-hidden="true">✡️</div>
               <div>
                 <h3 data-i18n="t1Title">Respect total de Chabbat &amp; des fêtes</h3>
-                <p data-i18n="t1Desc">Prestations en semaine, Motzaei Chabbat, Hol HaMoed, Hanoucca, Pourim, Lag BaOmer et Yom HaAtsmaout — dans le respect strict des horaires et traditions.</p>
+                <p data-i18n="t1Desc">Prestations en semaine, Motzaei Chabbat, Hol HaMoed, Hakafot Shniyot (Simhat Torah), Hanoucca, Pourim, Lag BaOmer et Yom HaAtsmaout — dans le respect strict des horaires et traditions.</p>
               </div>
             </div>
             <div class="pillar-row">
@@ -307,10 +408,10 @@
               <p style="margin-bottom:18px;" data-i18n="repSub">Construit avec vous avant le jour J et ajusté en direct à l’énergie de la piste :</p>
               <div class="genre-cloud">
                 <span class="genre-pill is-gold" data-i18n="g1">Hassidique &amp; Hora</span>
-                <span class="genre-pill is-gold" data-i18n="g2">Mizrahi &amp; Hits Israéliens</span>
-                <span class="genre-pill is-gold" data-i18n="g3">Houppa &amp; Piyoutim</span>
+                <span class="genre-pill is-gold" data-i18n="g2">Mizrahi Dati &amp; Ishay Ribo</span>
+                <span class="genre-pill is-gold" data-i18n="g3">Houppa, Vezakeni &amp; Piyoutim</span>
                 <span class="genre-pill" data-i18n="g4">Oriental &amp; Henné</span>
-                <span class="genre-pill" data-i18n="g5">Variété Française</span>
+                <span class="genre-pill" data-i18n="g5">Crooner &amp; Variété Française</span>
                 <span class="genre-pill" data-i18n="g6">Disco / Funk / Années 80</span>
                 <span class="genre-pill" data-i18n="g7">Pop &amp; Club International</span>
                 <span class="genre-pill" data-i18n="g8">Piano-Bar &amp; Lounge</span>
@@ -327,7 +428,7 @@
     </section>
 
     <!-- CITIES ACROSS ISRAEL -->
-    <section class="section" id="villes">
+    <section class="section section-alt" id="villes">
       <div class="container">
         <div class="section-head centered">
           <div class="eyebrow center" data-i18n="citiesEyebrow">Présence sur Tout le Territoire</div>
@@ -356,7 +457,7 @@
     </section>
 
     <!-- CONTACT & CONFIGURATOR + FAQ -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow" data-i18n="contactEyebrow">Réservation Directe Israël</div>
@@ -388,6 +489,14 @@
                 <span class="ltr-num" data-i18n="cardMailSub">fredericazoulay@hotmail.com</span>
               </div>
               <span class="direct-card-badge" data-i18n="cardMailBadge">Email</span>
+            </a>
+
+            <a href="https://www.youtube.com/@azoulayfrederic" target="_blank" rel="noopener noreferrer" class="direct-card" data-umami-event="frederic-yt-click">
+              <div class="direct-card-info">
+                <strong data-i18n="cardYtTitle">Chaîne YouTube Officielle</strong>
+                <span data-i18n="cardYtSub">@azoulayfrederic — Extraits Live &amp; Simhas</span>
+              </div>
+              <span class="direct-card-badge" data-i18n="cardYtBadge">YouTube</span>
             </a>
 
             <a href="https://www.instagram.com/frederic.azoulay/" target="_blank" rel="noopener noreferrer" class="direct-card" data-umami-event="frederic-ig-click">
@@ -506,6 +615,7 @@
           <div class="footer-links">
             <a href="tel:+972549093496" class="ltr-num" data-umami-event="frederic-phone-click">+972 54-909-3496 (054-909-3496)</a>
             <a href="mailto:fredericazoulay@hotmail.com" class="ltr-num" data-umami-event="frederic-email-click">fredericazoulay@hotmail.com</a>
+            <a href="https://www.youtube.com/@azoulayfrederic" target="_blank" rel="noopener noreferrer" data-umami-event="frederic-yt-click">YouTube • @azoulayfrederic</a>
             <a href="https://www.instagram.com/frederic.azoulay/" target="_blank" rel="noopener noreferrer" data-umami-event="frederic-ig-click">Instagram • @frederic.azoulay</a>
             <a href="https://www.instagram.com/azoulay.frederic/" target="_blank" rel="noopener noreferrer" data-i18n="footerIgArchive">Instagram Archives (@azoulay.frederic)</a>
             <a href="https://www.facebook.com/fredericazoulaydj/" target="_blank" rel="noopener noreferrer" data-umami-event="frederic-fb-click">Facebook • fredericazoulaydj</a>
@@ -515,7 +625,7 @@
         <div class="footer-col">
           <h4 data-i18n="footerCol2">France &amp; Les Twin Brothers</h4>
           <div class="footer-links">
-            <a href="/simha/" data-i18n="footerFranceLink">Événements en France &amp; Duo Twin Brothers →</a>
+            <a href="/simha/" data-i18n="footerFranceLink">Événements en France, Suisse &amp; Duo Twin Brothers →</a>
             <a href="/israel/" data-i18n="footerIsraelDualLink">Page Israël (Duo Twin Brothers &amp; Musiciens)</a>
           </div>
         </div>
@@ -533,6 +643,6 @@
     <a href="https://wa.me/972549093496" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-wa-quick data-umami-event="frederic-whatsapp-click" data-i18n="stickyWa">WhatsApp Direct</a>
   </div>
 
-  <script defer src="frederic.js?v=20261220c"></script>
+  <script defer src="frederic.js?v=20261220d"></script>
 </body>
 </html>
