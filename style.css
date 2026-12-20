@@ -23,7 +23,7 @@
   --glow-secondary: rgba(145, 96, 48, 0.08);
   --shadow: 0 24px 60px rgba(0, 0, 0, 0.50);
   --input-bg: #120F0C;
-  --img-filter: contrast(1.06) sepia(0.18) saturate(0.86) brightness(0.94);
+  --img-filter: none;
   --whatsapp: #25D366;
   --whatsapp-ink: #06210F;
 }
@@ -47,7 +47,7 @@
   --glow-secondary: rgba(164, 98, 112, 0.10);
   --shadow: 0 24px 60px rgba(0, 0, 0, 0.50);
   --input-bg: #171314;
-  --img-filter: contrast(1.04) sepia(0.12) saturate(0.92) brightness(0.96);
+  --img-filter: none;
 }
 
 [data-theme="saphir-royal"] {
@@ -69,7 +69,7 @@
   --glow-secondary: rgba(45, 96, 180, 0.22);
   --shadow: 0 24px 60px rgba(2, 6, 16, 0.55);
   --input-bg: #0B1528;
-  --img-filter: contrast(1.05) saturate(0.96) brightness(0.98);
+  --img-filter: contrast(1.03) saturate(1.02);
 }
 
 [data-theme="ivoire-doux"] {
@@ -91,7 +91,7 @@
   --glow-secondary: rgba(220, 198, 160, 0.24);
   --shadow: 0 18px 46px rgba(48, 36, 20, 0.09);
   --input-bg: #FAF7F0;
-  --img-filter: contrast(1.02) saturate(0.98);
+  --img-filter: none;
 }
 
 /* ==========================================================================
@@ -597,7 +597,7 @@ ul {
   position: relative;
   border-radius: 9px;
   overflow: hidden;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 4 / 5;
 }
 
 .portrait-inner.landscape {
@@ -610,6 +610,10 @@ ul {
   object-fit: cover;
   object-position: center top;
   filter: var(--img-filter);
+}
+
+.portrait-inner img.pos-lounge {
+  object-position: center 22%;
 }
 
 .portrait-overlay {
