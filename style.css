@@ -1462,8 +1462,11 @@ ul {
   transition: color 0.2s ease;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-links a[aria-current="page"],
+.mobile-menu-links a[aria-current="page"] {
   color: var(--accent-light);
+  font-weight: 600;
 }
 
 .footer-bottom {
