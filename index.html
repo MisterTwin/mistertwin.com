@@ -1,142 +1,652 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mister Twin - La magie de la musique live</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Tilt+Warp&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="img/favicon_m_small.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mister Twin — Yves Azoulay | Chanteur Crooner Live &amp; DJ (Lyon, Côte d'Azur, International)</title>
+  <meta name="description" content="La voix de vos plus belles soirées : Yves Azoulay (Mister Twin), chanteur crooner live Jazz, Lounge, Soul &amp; DJ festif pour restaurants, hôtels et réceptions privées.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mistertwin.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Mister Twin">
+  <meta property="og:title" content="Mister Twin — Chanteur Crooner Live &amp; DJ | Yves Azoulay">
+  <meta property="og:description" content="Du dîner crooner Jazz &amp; Lounge à l’énergie Soul, Funk &amp; Années 80 en fin de soirée. Restaurants, hôtels, lounges &amp; réceptions depuis 1992.">
+  <meta property="og:url" content="https://mistertwin.com/">
+  <meta property="og:image" content="https://mistertwin.com/img/og-mister-twin.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mister Twin — Chanteur Crooner Live &amp; DJ">
+  <meta name="twitter:description" content="Jazz, Lounge, Soul &amp; Soirées Festives — Yves Azoulay, Lyon, Côte d'Azur &amp; International.">
+  <meta name="twitter:image" content="https://mistertwin.com/img/og-mister-twin.jpg">
+  <meta name="theme-color" content="#0C0A09">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="a69149e6-4d6e-4998-9556-5f0b90dcd481"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MusicGroup",
+        "name": "Mister Twin",
+        "alternateName": "Yves Azoulay",
+        "url": "https://mistertwin.com/",
+        "image": "https://mistertwin.com/img/og-mister-twin.jpg",
+        "description": "Chanteur crooner live Jazz, Lounge, Soul & DJ festif pour restaurants, hôtels, lounges et réceptions privées depuis 1992.",
+        "genre": ["Jazz", "Lounge", "Soul", "Funk", "Crooner", "Variété internationale"],
+        "telephone": "+33615049082",
+        "email": "mistertwin@hotmail.fr",
+        "areaServed": ["Lyon", "Rhône-Alpes", "Côte d'Azur", "Saint-Tropez", "France", "International"],
+        "sameAs": [
+          "https://www.instagram.com/yves.azoulay/",
+          "https://www.tiktok.com/@yvesazoulay1",
+          "https://www.youtube.com/@azoulayyves9316",
+          "https://www.facebook.com/profile.php?id=100064282533127"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Comment se déroule une soirée avec Mister Twin dans un restaurant ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La prestation s’articule en deux temps fluides : une ambiance crooner, jazz et lounge à volume maîtrisé pendant l’apéritif et le dîner, suivie d’une montée en énergie soul, funk et années 80 en chant live et relais DJ lorsque la salle s’anime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Le matériel de sonorisation et d’éclairage est-il inclus ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, Yves Azoulay est entièrement autonome avec une sonorisation haute fidélité compacte (environ 2 m² d’emprise au sol) et un micro HF sans fil. Une simple prise secteur 220V suffit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Peut-on ajouter des musiciens live ou une formule duo ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, selon votre événement et votre budget, Mister Twin intervient en solo chanteur & DJ, accompagné de musiciens live (saxophoniste, pianiste, guitariste, percussionniste) ou en duo vocal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dans quelles régions se déplace Mister Twin ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Basé dans la région lyonnaise (Grand Lyon, Ain, Isère, Rhône-Alpes), Mister Twin se déplace également sur la Côte d’Azur (Saint-Tropez, Ramatuelle, Cannes, Monaco), dans les stations alpines (Méribel), partout en France et à l’international."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
-    <header>
-        <div class="logo-container">
-            <a href="#home"><img src="img/new_logo_mister_twin.webp" alt="Logo Mister Twin" class="logo"></a>
-            <h1>MISTER TWIN</h1>
+<body data-theme="noir-or">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Mister Twin — Accueil">
+        <span class="brand-name">MISTER TWIN</span>
+        <span class="brand-sub">Yves Azoulay • Crooner Live &amp; DJ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="#concept">Concept 2 Temps</a></li>
+          <li><a href="/restaurants/">Restaurants &amp; Hôtels</a></li>
+          <li><a href="/mariages/">Mariages</a></li>
+          <li><a href="#videos">Sessions Live</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="https://wa.me/33615049082?text=Bonjour%20Yves%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s%20pour%20une%20soir%C3%A9e." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-umami-event="whatsapp-click">Disponibilités</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-label="Menu mobile">
+    <div class="mobile-menu-links">
+      <a href="#concept">Concept 2 Temps <span>Live</span></a>
+      <a href="/restaurants/">Restaurants &amp; Hôtels <span>Pro</span></a>
+      <a href="/mariages/">Mariages &amp; Privé <span>Chic</span></a>
+      <a href="#videos">Sessions Live <span>Vidéo</span></a>
+      <a href="#artiste">L’Artiste <span>1992</span></a>
+      <a href="#contact">Contact &amp; Devis <span>Direct</span></a>
+    </div>
+    <div class="mobile-menu-actions">
+      <a href="https://wa.me/33615049082?text=Bonjour%20Yves%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block" data-umami-event="whatsapp-click">WhatsApp Direct</a>
+      <a href="tel:+33615049082" class="btn btn-outline btn-block" data-umami-event="phone-click">Appeler • 06 15 04 90 82</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Crooner • Jazz • Lounge • Soul &amp; Soirées Festives</div>
+          <h1>La voix de vos <em>plus belles soirées</em>, du dîner crooner au dancefloor.</h1>
+          <p class="hero-lead">Depuis 1992 en France et à l’international, Yves Azoulay habille vos dîners-concerts, brasseries, hôtels et réceptions privées : le velours d’un crooner live pendant le service, l’énergie d’un set Soul, Funk, Années 80 &amp; DJ quand la salle s’anime.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-video-id="G7f3jNx1FcA" data-video-title="Mister Twin — Session Jazz &amp; Soul Live (2026)" data-umami-event="video-play">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+              Écouter le Set Jazz &amp; Soul
+            </button>
+            <a href="https://wa.me/33615049082?text=Bonjour%20Yves%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s%20pour%20une%20soir%C3%A9e." target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-umami-event="whatsapp-click">
+              WhatsApp • 06 15 04 90 82
+            </a>
+          </div>
+          <div class="hero-badges">
+            <span>Grand Lyon &amp; Rhône-Alpes</span>
+            <span>Côte d’Azur &amp; Déplacements</span>
+            <span>Sonorisation Haute-Fidélité autonome</span>
+          </div>
         </div>
-        <nav>
-            <a href="#" class="toggle-nav"><i class="fas fa-bars"></i></a>
-            <ul>
-                <li><a href="#about">L'histoire</a></li>
-                <li><a href="#services">Prestations</a></li>
-                <li><a href="#gallery">Vidéos</a></li>
-                <li><a href="#contact">Contact</a></li>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <img src="img/yves-crooner.jpg" alt="Yves Azoulay — Mister Twin, chanteur crooner live en costume bleu avec micro" width="720" height="722">
+              <div class="portrait-overlay"></div>
+              <div class="portrait-caption">
+                <div>
+                  <div class="portrait-caption-title">« Feeling Good • Georgia • All Night Long »</div>
+                  <div class="portrait-caption-sub">100 % Chant Live + Relais DJ fin de soirée</div>
+                </div>
+                <button type="button" class="portrait-play-btn" data-video-id="juVJIwLgmwY" data-video-title="Mister Twin — Set Lounge Music" aria-label="Lancer le Set Lounge Music" data-umami-event="video-play">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="margin-left:2px;"><polygon points="6,4 20,12 6,20"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Repères clés">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-num">1992</span>
+          <span class="trust-label">+30 ans de scène live &amp; d’animation</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">2 en 1</span>
+          <span class="trust-label">Chanteur Crooner Live &amp; DJ soirée</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">2 m²</span>
+          <span class="trust-label">Installation discrète &amp; sono autonome</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">5★</span>
+          <span class="trust-label">Hôtels, plages, brasseries &amp; réceptions</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 2-Act Concept -->
+    <section class="section section-alt" id="concept">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="eyebrow center">La Formule Signature</div>
+          <h2>Un seul artiste, <em>deux atmosphères</em> maîtrisées</h2>
+          <p>Fini le choix entre un chanteur trop calme qui endort la salle et un DJ impersonnel pendant le dîner. Yves dose la voix, le volume et le tempo en fonction de votre clientèle.</p>
+        </div>
+
+        <div data-act-group>
+          <div class="act-switcher" role="tablist" aria-label="Les deux temps d’une soirée">
+            <button type="button" class="act-tab active" role="tab" aria-selected="true" data-act-target="acte1">
+              <strong>Acte I • Apéritif &amp; Dîner</strong>
+              <small>Crooner, Jazz, Lounge &amp; Velvet Soul</small>
+            </button>
+            <button type="button" class="act-tab" role="tab" aria-selected="false" data-act-target="acte2">
+              <strong>Acte II • Fin de Repas &amp; Dancefloor</strong>
+              <small>Soul, Funk, Années 80 &amp; Relais DJ</small>
+            </button>
+          </div>
+
+          <div class="act-panel active" data-act-panel="acte1" role="tabpanel">
+            <div>
+              <span class="act-time">19h30 – 21h45 • Ambiance feutrée</span>
+              <h3>L’Élégance <em>Crooner &amp; Lounge</em></h3>
+              <p>Un volume enveloppant pensé pour laisser parler les tables et valoriser l’expérience gastronomique. Les grands standards américains, italiens et français instaurent immédiatement une signature chaleureuse et raffinée.</p>
+              <div class="chip-list">
+                <span class="chip">Frank Sinatra</span>
+                <span class="chip">Michael Bublé</span>
+                <span class="chip">Ray Charles</span>
+                <span class="chip">Barry White</span>
+                <span class="chip">Charles Aznavour</span>
+                <span class="chip">Chris Isaak</span>
+                <span class="chip">Sade</span>
+                <span class="chip">Ed Sheeran</span>
+              </div>
+              <button type="button" class="btn btn-primary" data-video-id="juVJIwLgmwY" data-video-title="Mister Twin — Set Lounge Music (Dîner &amp; Cocktail)" data-umami-event="video-play">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+                Écouter le Set Lounge (4:51)
+              </button>
+            </div>
+            <div class="act-side">
+              <div class="energy-meter">
+                <div class="energy-row"><span>Respect des conversations</span><strong>100 %</strong></div>
+                <div class="energy-bar"><span style="width:100%"></span></div>
+              </div>
+              <div class="energy-meter">
+                <div class="energy-row"><span>Présence vocale live</span><strong>95 %</strong></div>
+                <div class="energy-bar"><span style="width:95%"></span></div>
+              </div>
+              <div class="energy-meter">
+                <div class="energy-row"><span>Intensité rythmique</span><strong>40 %</strong></div>
+                <div class="energy-bar"><span style="width:40%"></span></div>
+              </div>
+              <p style="font-size:0.86rem;border-top:1px solid var(--border);padding-top:14px;">Idéal pour les <strong>restaurants chics</strong>, terrasses d’été, bars lounge, vins d’honneur et dîners d’hôtels.</p>
+            </div>
+          </div>
+
+          <div class="act-panel" data-act-panel="acte2" role="tabpanel">
+            <div>
+              <span class="act-time">22h00 – Fin de soirée • Énergie &amp; Partage</span>
+              <h3>Soul, Funk, <em>Années 80</em> &amp; Relais DJ</h3>
+              <p>Lorsque les desserts s’achèvent et que les verres se prolongent, le tempo monte sans rupture. Yves quitte son pupitre pour chanter au cœur des tables, fédère toutes les générations, puis enchaîne en DJ jusqu’à la dernière danse.</p>
+              <div class="chip-list">
+                <span class="chip">Lionel Richie</span>
+                <span class="chip">George Benson</span>
+                <span class="chip">Luther Vandross</span>
+                <span class="chip">Kool &amp; The Gang</span>
+                <span class="chip">Phil Collins</span>
+                <span class="chip">Tubes Années 80</span>
+                <span class="chip">Disco &amp; Groove</span>
+                <span class="chip">Mix DJ Club</span>
+              </div>
+              <button type="button" class="btn btn-primary" data-video-id="04gT1eFESpk" data-video-title="Mister Twin — Soirée Live Années 80 (Brasserie B52)" data-umami-event="video-play">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+                Voir l’ambiance en restaurant (4:40)
+              </button>
+            </div>
+            <div class="act-side">
+              <div class="energy-meter">
+                <div class="energy-row"><span>Interaction avec la salle</span><strong>100 %</strong></div>
+                <div class="energy-bar"><span style="width:100%"></span></div>
+              </div>
+              <div class="energy-meter">
+                <div class="energy-row"><span>Chant live + Mix DJ</span><strong>100 %</strong></div>
+                <div class="energy-bar"><span style="width:100%"></span></div>
+              </div>
+              <div class="energy-meter">
+                <div class="energy-row"><span>Intensité rythmique</span><strong>92 %</strong></div>
+                <div class="energy-bar"><span style="width:92%"></span></div>
+              </div>
+              <p style="font-size:0.86rem;border-top:1px solid var(--border);padding-top:14px;">Plébiscité pour les <strong>brasseries festives</strong>, soirées à thème, anniversaires, réveillons et fins de mariages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prestations & Formats -->
+    <section class="section" id="prestations">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Prestations &amp; Configurations</div>
+          <h2>Des formules <em>sur-mesure</em> pour chaque lieu</h2>
+          <p>En solo autonome ou entouré de musiciens d’exception, chaque prestation est dimensionnée selon votre jauge, votre acoustique et le profil de votre soirée.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-featured">
+            <span class="card-badge">Cœur de métier</span>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+            </div>
+            <h3>Restaurants, Brasseries &amp; Hôtels</h3>
+            <p>Résidences régulières, dîners-concerts, déjeuners en terrasse, Saint-Valentin, Beaujolais Nouveau, Fête des Lumières et réveillons.</p>
+            <ul class="check-list">
+              <li>Progression dîner lounge → fin de soirée festive</li>
+              <li>Fidélisation clientèle &amp; hausse du ticket moyen</li>
+              <li>Installation rapide &amp; facturation professionnelle</li>
             </ul>
-        </nav>
-    </header>
+            <a href="/restaurants/" class="card-link">Découvrir l’offre établissements →</a>
+          </article>
 
-    <main>
-        <section id="home" class="section-padding">
-            <img class="poster" src="img/Poster Live Ambiance.png" alt="Poster Mister Twin Live">
-            <h2>La magie de la musique live</h2>
-            <p>En activité depuis 1992, Mister Twin a su se distinguer lors de ses tournées internationales (U.S.A., Australie, Grèce, Portugal, etc.) par une complicité unique avec le public. À travers des shows mémorables reprenant les plus grands standards de ces trente dernières années, Mister Twin propose une expérience inoubliable en reprenant des icônes telles que les Bee Gees, Michael Jackson, les Blues Brothers, et bien d'autres.</p>
-        </section>
-
-        <section id="about" class="section-padding">
-            <h2>Qui est Mister Twin</h2>
-            <div class="twins">
-                <div class="twin-info">
-                    <img src="img/Twin_brothers_round.jpg" alt="Logo Les Twin Brothers" class="logo-twin-small">
-                    <p>C'est d'abord avec son frère jumeau <a href="https://www.facebook.com/fredericazoulaydj/">Frédéric</a> qu'Yves fonde <a href="https://www.facebook.com/lestwinbrothers/">Les Twin Brothers</a> et se lance dans l'animation. Leur passé de G.O. au Club Méditerranée transforme chaque événement en une soirée mémorable. C'est pour embrasser un public plus large et s'ouvrir à des évènements plus intimistes qu'il se lance alors en solo.</p>
-                </div>
-                <div class="twin-info">
-                    <img src="img/new_logo_mister_twin.webp" alt="Logo Mister Twin" class="logo-twin-small">
-                    <p>Fort de nombreuses années d'expérience, Mister Twin a développé une relation exceptionnelle avec son public. Son talent pour chanter et danser tout en faisant participer le public garanti une ambiance de folie quel que soit le public. Son répertoire varié, alliant variété française et internationale, assure le succès de toutes vos soirées.</p>
-                    <p>C'est cette souplesse extraordinaire qui en fait l'animateur idéal de toutes vos occasions.</p>
-                </div>
+          <article class="card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M12 11v11"/><path d="m19 3-7 8-7-8Z"/></svg>
             </div>
-        </section>
+            <h3>Mariages, Cocktails &amp; Privé</h3>
+            <p>Vin d’honneur crooner élégant, ouverture de bal chantée en live, soirée dansante intergénérationnelle et événements d’entreprise.</p>
+            <ul class="check-list">
+              <li>De la cérémonie acoustique au dancefloor DJ</li>
+              <li>Option duo avec saxophoniste ou pianiste live</li>
+              <li>Accompagnement personnalisé de votre déroulé</li>
+            </ul>
+            <a href="/mariages/" class="card-link">Voir les formules mariages →</a>
+          </article>
 
-        <section id="services" class="section-padding">
-            <h2>Nos Prestations</h2>
-            <div class="services-grid">
-                <div class="service-item">
-                    <i class="fas fa-music"></i>
-                    <h3>Mariages</h3>
-                    <p>Célébrez votre union dans une ambiance festive et mémorable.</p>
-                </div>
-                <div class="service-item">
-                    <i class="fas fa-glass-cheers"></i>
-                    <h3>Soirées privées</h3>
-                    <p>Organisez une soirée inoubliable pour vos proches et vos amis.</p>
-                </div>
-                <div class="service-item">
-                    <i class="fas fa-building"></i>
-                    <h3>Comités d'entreprise</h3>
-                    <p>Animez vos événements d'entreprise avec dynamisme et professionnalisme.</p>
-                </div>
-                <div class="service-item">
-                    <i class="fas fa-utensils"></i>
-                    <h3>Restaurants</h3>
-                    <p>Offrez une ambiance chaleureuse et conviviale à vos clients avec Mister Twin en crooner.</p>
-                </div>
+          <article class="card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
             </div>
-            <p>Que ce soit pour un mariage, une soirée privée, un comité d'entreprise, ou tout autre type d'événement, Mister Twin offre une prestation sur mesure. Avec une sonorisation et du matériel haut de gamme, Yves Azoulay garantit une qualité d'écoute exceptionnelle, faisant de chaque soirée un événement réussi.</p>
-            <p>D'une soirée de Saint Valentin dans un petit restaurant intimiste à l'animation d'un 14 juillet sur scène, seul ou à deux, accompagné de musiciens ou non, toutes les configurations sont possibles selon votre vision.</p>
-        </section>
+            <h3>Duo &amp; Musiciens Live</h3>
+            <p>Pour les grandes occasions, enrichissez le show : saxophoniste, pianiste, guitariste, percussionniste ou réunion en duo vocal.</p>
+            <ul class="check-list">
+              <li>Duo emblématique Les Twin Brothers (2 voix + DJ)</li>
+              <li>Sections instrumentales live à la carte</li>
+              <li>Déplacements France entière &amp; international</li>
+            </ul>
+            <a href="/twins/" class="card-link">Découvrir la formule duo →</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <section id="gallery" class="section-padding">
-            <h2>Vidéos</h2>
-            <div id="video-gallery">
-                <div class="video-container">
-                    <a href="https://www.youtube.com/watch?v=04gT1eFESpk" data-lity>
-                        <img src="https://img.youtube.com/vi/04gT1eFESpk/maxresdefault.jpg" alt="Aperçu de la vidéo">
-                    </a>
-                </div>
-                <div class="video-container">
-                    <a href="https://www.youtube.com/watch?v=Ld1AghHNKxA" data-lity>
-                        <img src="https://img.youtube.com/vi/Ld1AghHNKxA/maxresdefault.jpg" alt="Aperçu de la vidéo">
-                    </a>
-                </div>
-                <div class="video-container">
-                    <a href="https://www.youtube.com/watch?v=S38ToJuI2rs" data-lity>
-                        <img src="https://img.youtube.com/vi/S38ToJuI2rs/maxresdefault.jpg" alt="Aperçu de la vidéo">
-                    </a>
-                </div>
-                <div class="video-container">
-                    <a href="https://www.youtube.com/watch?v=QJ5m2YRwtyQ" data-lity>
-                        <img src="https://img.youtube.com/vi/QJ5m2YRwtyQ/maxresdefault.jpg" alt="Aperçu de la vidéo">
-                    </a>
-                </div>
+    <!-- Video Sessions -->
+    <section class="section section-alt" id="videos">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Écouter &amp; Voir</div>
+          <h2>Sessions <em>Live récentes</em></h2>
+          <p>Cliquez sur un extrait pour écouter la voix et ressentir l’énergie de Mister Twin en conditions réelles — du lounge feutré à la salle en fusion.</p>
+        </div>
+
+        <div class="video-grid">
+          <button type="button" class="video-card" data-video-id="G7f3jNx1FcA" data-video-title="Mister Twin — Chanteur Jazz &amp; Soul (2026)" data-umami-event="video-play">
+            <div class="video-thumb">
+              <span class="video-tag">Crooner &amp; Soul • 2026</span>
+              <img src="https://i.ytimg.com/vi/G7f3jNx1FcA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/G7f3jNx1FcA/hqdefault.jpg';" alt="Mister Twin — Session Jazz &amp; Soul Live 2026" loading="lazy">
+              <span class="video-play"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">3:40</span>
             </div>
-        </section>
+            <div class="video-meta">
+              <h3>Session Jazz &amp; Soul Live</h3>
+              <p>Frank Sinatra, Ray Charles, Lionel Richie, Barry White, Phil Collins.</p>
+            </div>
+          </button>
 
-        <section id="contact" class="section-padding">
-            <h2>Contact</h2>
-            <p>Pour toute demande de réservation ou pour obtenir plus d'informations, n'hésitez pas à nous contacter (coordonnées en pied de page). Mister Twin s'adapte à vos besoins pour offrir une animation unique et personnalisée à votre événement.</p>
-            <!-- <form id="contact-form"
-            action="https://formspree.io/f/mjvnowvp"
-            method="POST"
-            accept-charset="utf-8">
-                <div class="form-group">
-                    <label for="name">Nom</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" rows="5" name="message" required></textarea>
-                </div>
-                <input type="hidden" name="_subject" id="email-subject" value="Contact client mistertwin.com">
-                <button type="submit">Envoyer</button>
-            </form> -->
-        </section>
-    </main>
+          <button type="button" class="video-card" data-video-id="juVJIwLgmwY" data-video-title="Mister Twin — Set Lounge Music (2025)" data-umami-event="video-play">
+            <div class="video-thumb">
+              <span class="video-tag">Ambiance Dîner • 2025</span>
+              <img src="https://i.ytimg.com/vi/juVJIwLgmwY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/juVJIwLgmwY/hqdefault.jpg';" alt="Mister Twin — Set Lounge Music 2025" loading="lazy">
+              <span class="video-play"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">4:51</span>
+            </div>
+            <div class="video-meta">
+              <h3>Set Lounge &amp; Cocktail</h3>
+              <p>Charles Aznavour, Chris Isaak, The Police, Ed Sheeran, classiques revisités.</p>
+            </div>
+          </button>
 
-    <footer>
-        <p>&copy; 2024 Mister Twin - 06 15 04 90 82 - mistertwin@hotmail.fr
-            <a href="https://www.facebook.com/p/MISTER-TWIN-100064282533127/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" style="height: 24px; width: 24px;"></a>
-        </p>
-    </footer>
+          <button type="button" class="video-card" data-video-id="JYc--tudnoE" data-video-title="Mister Twin — Villa Italia (Portugal) &amp; Nioulargo Plage (Saint-Tropez)" data-umami-event="video-play">
+            <div class="video-thumb">
+              <span class="video-tag">Hôtels &amp; Plages</span>
+              <img src="https://i.ytimg.com/vi/JYc--tudnoE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/JYc--tudnoE/hqdefault.jpg';" alt="Mister Twin à l'Hôtel Grande Real Villa Italia et Nioulargo Plage" loading="lazy">
+              <span class="video-play"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">2:46</span>
+            </div>
+            <div class="video-meta">
+              <h3>Villa Italia (Cascais) &amp; Nioulargo Plage</h3>
+              <p>L’expérience des établissements 5★ et des plages privées de Ramatuelle.</p>
+            </div>
+          </button>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lity/2.4.1/lity.min.js"></script>
-    <script src="script.js"></script>
+          <button type="button" class="video-card" data-video-id="04gT1eFESpk" data-video-title="Mister Twin — Soirée Années 80 en Restaurant (B52)" data-umami-event="video-play">
+            <div class="video-thumb">
+              <span class="video-tag">Restaurant Festif</span>
+              <img src="https://i.ytimg.com/vi/04gT1eFESpk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/04gT1eFESpk/hqdefault.jpg';" alt="Mister Twin — Soirée Années 80 au restaurant B52" loading="lazy">
+              <span class="video-play"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="video-duration">4:40</span>
+            </div>
+            <div class="video-meta">
+              <h3>Soirée Live &amp; Années 80 — Brasserie B52</h3>
+              <p>Quand la salle chante et danse en fin de service : convivialité garantie.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- L'Artiste & Références -->
+    <section class="section" id="artiste">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <div class="eyebrow">L’Artiste • Depuis 1992</div>
+            <h2 style="font-size:clamp(2.1rem,4vw,3.1rem);margin-bottom:16px;">L’instinct de la scène, <em>forgé sur trois décennies</em></h2>
+            <div class="gold-rule"></div>
+            <p style="margin-bottom:16px;">Ancien artiste de scène au Club Méditerranée et chanteur en tournées internationales (États-Unis, Australie, Portugal, Grèce), Yves Azoulay possède ce talent rare : <strong>savoir lire une salle en quelques notes</strong>.</p>
+            <p style="margin-bottom:18px;">Chaleureux, élégant et toujours juste dans son rapport au public, il adapte son smoking, son répertoire et son énergie au cachet de chaque établissement — du dîner intime sur les Bords de Saône aux terrasses mythiques de Saint-Tropez.</p>
+            <div class="venue-cloud" aria-label="Scènes et établissements de référence">
+              <span class="venue-pill"><strong>Hôtel de Paris</strong> • St-Tropez</span>
+              <span class="venue-pill"><strong>Nioulargo Plage</strong> • Ramatuelle</span>
+              <span class="venue-pill"><strong>Villa Italia</strong> • Cascais</span>
+              <span class="venue-pill"><strong>Casino de Hyères</strong></span>
+              <span class="venue-pill"><strong>Garbis</strong> • Lyon 6e</span>
+              <span class="venue-pill"><strong>Garden Garden</strong> • Chavanoz</span>
+              <span class="venue-pill"><strong>L’Arôme</strong> • Caluire</span>
+              <span class="venue-pill"><strong>La Voile Verte</strong> • Albigny</span>
+              <span class="venue-pill"><strong>Brasserie B52</strong> • Ambérieu</span>
+              <span class="venue-pill"><strong>Méribel</strong> • 3 Vallées</span>
+            </div>
+          </div>
+
+          <div class="card" style="padding:34px;">
+            <div class="eyebrow" style="margin-bottom:8px;">Clé en Main Professionnel</div>
+            <h3 style="font-size:1.9rem;">Zéro contrainte pour votre établissement</h3>
+            <p>Tout est pensé pour s’intégrer fluidement avant l’arrivée de vos premiers clients, sans encombrer votre service ni saturer l’acoustique.</p>
+            <div class="tech-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+              <div class="tech-item">
+                <h4>Sono Haute-Fidélité</h4>
+                <p>Système acoustique élégant et équilibré, adapté aux salles de 30 à 300 couverts.</p>
+              </div>
+              <div class="tech-item">
+                <h4>Emprise de 2 m²</h4>
+                <p>Scénographie discrète avec console compacte et micro sans fil longue portée.</p>
+              </div>
+              <div class="tech-item">
+                <h4>Installation avant service</h4>
+                <p>Balance sonore réglée avant le coup de feu pour un confort d’écoute parfait.</p>
+              </div>
+              <div class="tech-item">
+                <h4>Facturation &amp; Souplesse</h4>
+                <p>Résidences régulières, soirées ponctuelles ou événements sur mesure en solo/musiciens.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SEO -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head centered">
+          <div class="eyebrow center">Questions Fréquentes</div>
+          <h2>Tout savoir avant de <em>réserver</em></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Comment se déroule une soirée avec Mister Twin dans un restaurant ?</summary>
+            <div class="faq-body">La prestation s’articule en deux temps fluides : un set crooner, jazz et lounge à volume maîtrisé pendant l’apéritif et le dîner, puis une montée progressive en soul, funk et années 80 en chant live et relais DJ lorsque la salle s’anime.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Le matériel de sonorisation est-il inclus ?</summary>
+            <div class="faq-body">Oui. Yves Azoulay arrive entièrement autonome avec sa sonorisation haute fidélité, sa régie DJ compacte et son micro sans fil. Une simple prise électrique 220V et environ 2 m² suffisent.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Peut-on ajouter des musiciens live ou une formule duo ?</summary>
+            <div class="faq-body">Tout à fait : saxophoniste, pianiste, guitariste, percussionniste ou duo vocal selon l’ampleur de votre événement. La formule est bâtie sur mesure après un court échange téléphonique ou WhatsApp.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Dans quelles villes et régions intervient Mister Twin ?</summary>
+            <div class="faq-body">Très actif à Lyon et en Rhône-Alpes (Lyon 6e, Villeurbanne, Caluire, Bords de Saône, Ain, Isère, stations alpines comme Méribel), Mister Twin se déplace sur la Côte d’Azur (Saint-Tropez, Ramatuelle, Cannes, Monaco), dans toute la France et à l’international.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quick Configurator -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Réservation &amp; Contact Direct</div>
+          <h2>Vérifiez une date en <em>30 secondes</em></h2>
+          <p>Réponse rapide sur WhatsApp, par téléphone ou par email — pour une soirée ponctuelle, une résidence régulière ou un devis sur mesure.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <a href="https://wa.me/33615049082?text=Bonjour%20Yves%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s%20pour%20une%20soir%C3%A9e." target="_blank" rel="noopener noreferrer" class="direct-card is-wa" data-umami-event="whatsapp-click">
+              <div class="direct-card-info">
+                <strong>WhatsApp Direct</strong>
+                <span>Canal le plus rapide • Réponse dans la journée</span>
+              </div>
+              <span class="direct-card-badge">Écrire →</span>
+            </a>
+
+            <a href="tel:+33615049082" class="direct-card" data-umami-event="phone-click">
+              <div class="direct-card-info">
+                <strong>06 15 04 90 82</strong>
+                <span>Appel direct Yves Azoulay</span>
+              </div>
+              <span class="direct-card-badge">Appeler</span>
+            </a>
+
+            <a href="mailto:mistertwin@hotmail.fr?subject=Demande%20de%20r%C3%A9servation%20%E2%80%94%20Mister%20Twin" class="direct-card" data-umami-event="email-click">
+              <div class="direct-card-info">
+                <strong>mistertwin@hotmail.fr</strong>
+                <span>Devis détaillés &amp; programmations annuelles</span>
+              </div>
+              <span class="direct-card-badge">Email</span>
+            </a>
+
+            <div style="padding-top:14px;">
+              <div style="font-size:0.74rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:8px;">Agenda &amp; Extraits récents</div>
+              <div class="social-row">
+                <a href="https://www.instagram.com/yves.azoulay/" target="_blank" rel="noopener noreferrer" class="social-pill" data-umami-event="social-instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+                  Instagram @yves.azoulay
+                </a>
+                <a href="https://www.tiktok.com/@yvesazoulay1" target="_blank" rel="noopener noreferrer" class="social-pill" data-umami-event="social-tiktok">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                  TikTok @yvesazoulay1
+                </a>
+                <a href="https://www.youtube.com/@azoulayyves9316" target="_blank" rel="noopener noreferrer" class="social-pill" data-umami-event="social-youtube">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 15,12 10,15" fill="currentColor"/></svg>
+                  YouTube Live
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100064282533127" target="_blank" rel="noopener noreferrer" class="social-pill" data-umami-event="social-facebook">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                  Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form-card">
+            <h3>Préparer ma demande</h3>
+            <p>Sélectionnez votre besoin : votre message s’ouvre prêt à être envoyé sur WhatsApp ou par email.</p>
+            <form id="booking-form" data-default-phone="33615049082" data-greeting="Bonjour Yves,">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="eventType">Type d’événement</label>
+                  <select id="eventType" name="eventType">
+                    <option value="Soirée Restaurant / Brasserie / Lounge" selected>Restaurant / Brasserie / Lounge</option>
+                    <option value="Hôtel / Plage privée / Résidence">Hôtel / Plage privée / Résidence</option>
+                    <option value="Mariage / Vin d'honneur">Mariage / Vin d’honneur</option>
+                    <option value="Soirée privée / Anniversaire">Soirée privée / Anniversaire</option>
+                    <option value="Événement d'entreprise / Séminaire">Événement d’entreprise / Séminaire</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="lineup">Formule envisagée</label>
+                  <select id="lineup" name="lineup">
+                    <option value="Solo Chanteur Live &amp; DJ" selected>Solo Chanteur Live &amp; DJ</option>
+                    <option value="Avec Musiciens (Saxo, Piano, Guitare...)">Avec Musiciens Live (Saxo, Piano…)</option>
+                    <option value="Duo Les Twin Brothers (2 voix + DJ)">Duo Les Twin Brothers</option>
+                    <option value="Conseillez-moi selon mon lieu">Conseillez-moi</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="dateInfo">Date ou récurrence</label>
+                  <input id="dateInfo" name="dateInfo" type="text" placeholder="Ex : Vendredi 15 mai / 1x par mois">
+                </div>
+                <div class="field">
+                  <label for="location">Ville / Établissement</label>
+                  <input id="location" name="location" type="text" placeholder="Ex : Lyon 6e, Saint-Tropez…">
+                </div>
+                <div class="field full">
+                  <label for="contactName">Votre nom</label>
+                  <input id="contactName" name="contactName" type="text" placeholder="Nom ou nom du restaurant / société">
+                </div>
+                <div class="field full">
+                  <label for="notes">Ambiance souhaitée (optionnel)</label>
+                  <textarea id="notes" name="notes" rows="2" placeholder="Ex : dîner crooner 20h puis années 80 / DJ à 22h30, 80 couverts"></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-whatsapp" data-umami-event="devis-whatsapp">Envoyer sur WhatsApp →</button>
+                <button type="button" class="btn btn-outline" data-send-email data-umami-event="devis-email">Envoyer par Email</button>
+              </div>
+              <div class="form-note">Aucune donnée stockée sur le site : envoi direct vers Yves Azoulay.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom:12px;">
+            <span class="brand-name">MISTER TWIN</span>
+            <span class="brand-sub">Yves Azoulay • Depuis 1992</span>
+          </div>
+          <p style="font-size:0.88rem;max-width:340px;">Chanteur crooner live &amp; DJ — Jazz, Lounge, Soul, Funk et grands standards internationaux pour établissements et réceptions d’exception.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Univers &amp; Prestations</h4>
+          <div class="footer-links">
+            <a href="/restaurants/">Crooner Restaurants &amp; Lounges</a>
+            <a href="/mariages/">Mariages &amp; Musiciens Live</a>
+            <a href="/twins/">Duo Les Twin Brothers</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Autres Formules</h4>
+          <div class="footer-links">
+            <a href="/barmitzva/">Fêtes Familiales &amp; Tradition</a>
+            <a href="/israel/">Séjours &amp; International</a>
+            <a href="/seniors/">Résidences Seniors</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mister Twin — Yves Azoulay <button type="button" class="artist-access-trigger" aria-label="Accès artiste">✦</button></span>
+        <span>06 15 04 90 82 • mistertwin@hotmail.fr</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="Actions rapides">
+    <button type="button" class="btn btn-outline btn-sm" data-video-id="G7f3jNx1FcA" data-video-title="Mister Twin — Session Jazz &amp; Soul Live" data-umami-event="video-play">▶ Écouter Live</button>
+    <a href="https://wa.me/33615049082?text=Bonjour%20Yves%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-umami-event="whatsapp-click">WhatsApp / Réserver</a>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
