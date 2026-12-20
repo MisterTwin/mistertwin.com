@@ -259,16 +259,6 @@
   font-weight: 700;
 }
 
-.gift-message .gift-signature {
-  margin-top: 22px;
-  font-size: .88rem;
-}
-
-.gift-signature strong {
-  color: var(--accent-light);
-  font: italic 600 1.78rem/1.4 'Cormorant Garamond', Georgia, serif;
-}
-
 .gift-open {
   position: relative;
   display: flex;
@@ -704,10 +694,6 @@
 
   .gift-message p + p {
     margin-top: 10px;
-  }
-
-  .gift-message .gift-signature {
-    margin-top: 15px;
   }
 
   .gift-open {
