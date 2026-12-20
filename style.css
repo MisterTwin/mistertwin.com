@@ -417,6 +417,24 @@ ul {
   transform: scaleX(1);
 }
 
+.nav-links.nav-links-compact {
+  gap: 17px;
+}
+
+.nav-links.nav-links-compact a {
+  font-size: 0.80rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .nav-links.nav-links-compact {
+    gap: 13px;
+  }
+  .nav-links.nav-links-compact a {
+    font-size: 0.77rem;
+  }
+}
+
 .nav-toggle {
   display: none;
   background: transparent;
