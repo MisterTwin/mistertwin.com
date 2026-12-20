@@ -1,0 +1,38 @@
+.print-contact { display:none }
+.hero-badges a, .admin a { text-decoration:underline; text-underline-offset:3px }
+#offres { scroll-margin-top:100px }
+#fiche h3 { font-size:1.55rem; line-height:1.15 }
+.notes, .seasons { display:grid; gap:2rem; margin:2rem 0 }
+.notes { grid-template-columns:repeat(2,1fr) }
+.notes h3, .admin h3 { margin-bottom:.6rem }
+.packages, .admin { padding:clamp(16px,3vw,34px); background:var(--accent-soft); border-radius:16px }
+.packages .btn, .admin p + p { margin-top:1rem }
+.seasons { grid-template-columns:repeat(auto-fit,minmax(115px,1fr)); gap:1rem; list-style:none; padding:0; font-size:.87rem }
+.seasons li { border-top:2px solid var(--accent); padding-top:.6rem }
+.seasons b { display:block; color:var(--accent) }
+.admin { margin-bottom:2rem }
+#fiche button { max-width:100%; white-space:normal }
+@media screen and (max-width:700px) {
+  .site-header .brand-sub { white-space:normal; line-height:1.35 }
+  .site-header .brand { flex-shrink:1 }
+  .site-header .brand-name { font-size:clamp(16px,5vw,22px) }
+  .notes { grid-template-columns:1fr }
+}
+@page { size:A4 portrait; margin:13mm }
+@media print {
+  body > :not(main), main > :not(#fiche), #fiche .btn, body::before, body::after, #fiche .eyebrow::before { display:none!important }
+  html, body, main, #fiche, #fiche * {
+    background:white; color:#26201c; margin:0; padding:0; width:auto; max-width:none;
+    font:10pt/1.32 Arial,sans-serif; box-shadow:none; transform:none; letter-spacing:normal
+  }
+  #fiche .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:5mm }
+  #fiche .card { display:block; border:none }
+  #fiche .notes { grid-template-columns:1fr 1fr; gap:6mm; margin:5mm 0 }
+  #fiche .eyebrow, #fiche b { color:#865425; font:bold 9pt Arial,sans-serif }
+  #fiche h2, #fiche h2 em { font:bold 20pt Georgia,serif; margin:1mm 0 4mm }
+  #fiche h3 { font:bold 13pt Georgia,serif; margin-bottom:1.5mm }
+  #fiche .seasons { grid-template-columns:repeat(7,1fr); gap:2mm; margin:4mm 0 }
+  #fiche .seasons li, #fiche .seasons b { font-size:8.5pt }
+  #fiche .admin, #fiche .print-contact, #fiche #offres { border-top:1pt solid #865425; padding-top:3mm; border-radius:0 }
+  #fiche .print-contact { display:block; margin-top:5mm; text-align:center; font-weight:bold; line-height:1.6 }
+}
