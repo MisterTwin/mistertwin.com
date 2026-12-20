@@ -1272,6 +1272,63 @@ p {
   line-height: 1.62;
 }
 
+.brother-banner {
+  margin-top: 24px;
+  padding: 24px 26px;
+  border-radius: 14px;
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  background:
+    radial-gradient(circle at 90% 20%, rgba(56, 189, 248, 0.14), transparent 55%),
+    linear-gradient(145deg, #0D1B36, #0B1222);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brother-banner-copy {
+  flex: 1 1 460px;
+}
+
+.brother-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #93C5FD;
+  margin-bottom: 6px;
+}
+
+.brother-banner h3 {
+  font-size: 1.65rem;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.brother-banner p {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+  line-height: 1.6;
+}
+
+.brother-banner code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.84em;
+  color: var(--gold-bright);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.brother-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
 .bookmark-banner {
   margin-top: 24px;
   padding: 20px 24px;
