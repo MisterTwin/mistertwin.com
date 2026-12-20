@@ -1,235 +1,493 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,follow">
-  <meta name="theme-color" content="#0C0A09">
-  <title>Mazal Tov, Yves ! — Le cadeau de Kévin</title>
-  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#090807">
+  <title>La Loge Privée de Tonton Yves — Mister Twin V2</title>
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg?v=20261220">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261220c">
-  <link rel="stylesheet" href="gift.css">
-  <script defer src="gift.js"></script>
+  <link rel="stylesheet" href="yves.css?v=20261220">
 </head>
-<body class="gift-page" data-theme="noir-or">
-  <header class="gift-stage" id="haut">
-    <div class="gift-wrap">
-      <div class="gift-topline">
-        <a class="gift-brand" href="/">MISTER TWIN <span aria-hidden="true">✦</span></a>
-        <a class="gift-shortcut" href="#pages">Mes liens ↓</a>
-      </div>
+<body>
+  <div class="grain" aria-hidden="true"></div>
 
-      <div class="gift-grid">
-        <div class="gift-heading">
-          <div class="eyebrow">De Kévin, pour Yves</div>
-          <h1>Mazal Tov,<br><em>tonton Yves !</em></h1>
-        </div>
-
-        <div class="gift-picture">
-          <div class="gift-record" aria-hidden="true"></div>
-          <figure class="gift-photo">
-            <img src="../img/Yves-EDIT.jpg" alt="Yves Azoulay, souriant, micro à la main" width="810" height="812" fetchpriority="high">
-            <figcaption>Mister Twin <span>Yves Azoulay</span></figcaption>
-          </figure>
-          <div class="gift-ribbon" aria-hidden="true"><span></span></div>
-          <span class="gift-star gift-star-one" aria-hidden="true">✦</span>
-          <span class="gift-star gift-star-two" aria-hidden="true">✧</span>
-        </div>
-
-        <div class="gift-message">
-          <p class="gift-lead">C’est Lucky qui va être jaloux ! <strong>Même le SEO est offert.</strong></p>
-          <p>Voilà la V2, toujours 100&nbsp;% IA. Depuis la V1 de Claude en 2024, on est passé à la magie noire. Quand tu auras le temps, envoie-moi un bon gros pavé par mail avec tout ce que tu veux changer ou ajouter, même de nouvelles pages.</p>
-          <p>Le choix des vidéos reste son angle mort. Envoie-moi les liens (YouTube de préférence) en précisant où les mettre. L’IA n’a que quelques images et du texte pour juger l’ambiance.</p>
-          <a class="gift-open" id="ouvrir-cadeau" href="#pages">
-            Déballer mon cadeau <span aria-hidden="true">↓</span>
-          </a>
-        </div>
-      </div>
+  <!-- Sticky VIP Backstage Bar (designed as Yves's everyday bookmark toolbar) -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#haut" class="pass-badge">
+        <span class="pass-dot" aria-hidden="true"></span>
+        <span class="pass-title">MISTER TWIN</span>
+        <span class="pass-tag">Loge Privée • Yves</span>
+      </a>
+      <nav class="topbar-actions" aria-label="Raccourcis back-office">
+        <a href="#univers" class="top-pill">3 Mondes</a>
+        <a href="#envoi" class="top-pill">Envoi Express</a>
+        <a href="https://cloud.umami.is/share/tohK5FZPrzFKwSRb" target="_blank" rel="noopener noreferrer" class="top-pill is-gold">📊 Mes Stats ↗</a>
+      </nav>
     </div>
   </header>
 
-  <main class="gift-wrap gift-directory" id="pages" tabindex="-1">
-    <div class="directory-heading">
-      <div>
-        <div class="eyebrow">Ton site, à portée de main</div>
-        <h2>À chaque occasion,<br><em>son lien.</em></h2>
-      </div>
-      <p>Choisis la page qui correspond à ton contact. Touche son titre pour la voir, copie son adresse ou partage-la directement depuis ton téléphone.</p>
-    </div>
+  <main id="haut">
+    <!-- Hero Reveal -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Cadeau de Kévin • Édition V2</div>
+          <h1>Mazal Tov,<br><em>tonton Yves !</em></h1>
+          <p class="hero-punch">C’est Lucky qui va être jaloux ! <strong>Même le SEO est offert.</strong></p>
+          <p class="hero-story">Voilà ta V2, toujours 100&nbsp;% IA — mais depuis la V1 bricolée en 2024, on est passé à la magie noire. Avec <strong>un seul nom de domaine</strong>, tu as désormais <strong>3 vrais sites indépendants</strong>, chacun avec son look, son discours et ses portes d’entrée Google, sans jamais mélanger tes clientèles.</p>
 
-    <nav class="gift-nav" aria-label="Accès rapides">
-      <a href="#solo">Yves en solo</a>
-      <a href="#fetes">Fêtes et séjours</a>
-      <a href="#duo">Frédéric &amp; Israël</a>
-      <a href="https://cloud.umami.is/share/tohK5FZPrzFKwSRb" target="_blank" rel="noopener noreferrer">Statistiques Umami ↗</a>
-    </nav>
+          <div class="hero-cta-row">
+            <a href="#univers" id="reveal-btn" class="btn btn-gold">
+              Découvrir la folie des 3 mondes ↓
+            </a>
+            <a href="https://cloud.umami.is/share/tohK5FZPrzFKwSRb" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              📊 Voir mes visites en direct ↗
+            </a>
+          </div>
 
-    <section class="gift-section" id="solo" aria-labelledby="solo-title">
-      <h2 id="solo-title">Yves en solo</h2>
-      <div class="gift-links">
-        <article class="gift-card" data-theme="noir-or">
-          <h3>
-            <a class="page-link" href="/">
-              Mister Twin <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/</span>
-            </a>
-          </h3>
-          <p>Pour un premier contact qui veut découvrir ta voix, tes vidéos et toutes tes prestations de crooner et DJ.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Mister Twin" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Mister Twin">Partager</a>
+          <div class="hero-kpis" aria-label="Chiffres clés de la refonte">
+            <div class="kpi">
+              <strong>3</strong>
+              <span>Univers étanches &amp; 3 directions artistiques</span>
+            </div>
+            <div class="kpi">
+              <strong>10</strong>
+              <span>Pages optimisées pour Google (SEO)</span>
+            </div>
+            <div class="kpi">
+              <strong>1 tap</strong>
+              <span>Devis WhatsApp pré-remplis sans bug</span>
+            </div>
+            <div class="kpi">
+              <strong>0 €</strong>
+              <span>D’hébergement &amp; stats Umami incluses</span>
+            </div>
           </div>
-        </article>
-        <article class="gift-card" data-theme="noir-or">
-          <h3>
-            <a class="page-link" href="/restaurants/">
-              Restaurants &amp; hôtels <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/restaurants</span>
-            </a>
-          </h3>
-          <p>Aux restaurateurs, hôteliers et responsables de bars qui cherchent une ambiance live pour un dîner ou des soirées régulières.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Restaurants et hôtels" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Frestaurants%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Restaurants et hôtels">Partager</a>
-          </div>
-        </article>
-        <article class="gift-card" data-theme="velours-champagne">
-          <h3>
-            <a class="page-link" href="/mariages/">
-              Mariages &amp; privé <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/mariages</span>
-            </a>
-          </h3>
-          <p>Aux futurs mariés et wedding planners qui veulent du jazz au cocktail, des musiciens live ou un DJ pour la soirée.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Mariages et privé" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fmariages%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Mariages et privé">Partager</a>
-          </div>
-        </article>
-        <article class="gift-card" data-theme="ivoire-doux">
-          <h3>
-            <a class="page-link" href="/seniors/">
-              Établissements seniors <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/seniors</span>
-            </a>
-          </h3>
-          <p>Aux directions d’EHPAD, équipes d’animation, résidences seniors, CCAS et mairies. Pense à leur signaler la fiche A4 et les forfaits anniversaires.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Établissements seniors" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fseniors%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Établissements seniors">Partager</a>
-          </div>
-        </article>
+        </div>
+
+        <div class="sleeve-stage" aria-label="Pochette collector Mister Twin">
+          <div class="vinyl-disc" aria-hidden="true"></div>
+          <figure class="sleeve-card" style="margin:0;">
+            <div class="sleeve-photo">
+              <img src="../img/yves-crooner.jpg" alt="Yves Azoulay — Mister Twin, micro en main" width="720" height="722">
+              <div class="sleeve-meta">
+                <div>
+                  <strong>Mister Twin</strong>
+                  <span>Yves Azoulay • V2</span>
+                </div>
+                <span class="sleeve-edition">3 en 1</span>
+              </div>
+            </div>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="gift-section" id="fetes" aria-labelledby="fetes-title">
-      <h2 id="fetes-title">Fêtes et séjours</h2>
-      <div class="gift-links">
-        <article class="gift-card" data-theme="saphir-royal">
-          <h3>
-            <a class="page-link" href="/simha/">
-              Simhas <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/simha</span>
-            </a>
-          </h3>
-          <p>Aux familles et organisateurs de la communauté juive qui souhaitent découvrir vos formules en France et en Israël.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Simhas" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fsimha%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Simhas">Partager</a>
+    <!-- THE CHAMELEON SHOWCASE: 1 DOMAIN = 3 WORLDS -->
+    <section class="section chameleon-section" id="univers">
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">Le Tour de Magie</div>
+          <h2>1 adresse, <em>3 univers caméléon</em></h2>
+          <p>Clique sur chacun des 3 mondes ci-dessous : chaque public voit exactement la facette que tu veux lui montrer — et ne devine jamais les autres.</p>
+        </div>
+
+        <!-- 3 Chameleon Tabs -->
+        <div class="world-tabs" role="tablist" aria-label="Les 3 univers du site">
+          <button type="button" class="world-tab is-active" role="tab" aria-selected="true" data-world-tab="crooner" style="--tab-accent:#F0D59B;">
+            <div class="world-tab-top">
+              <span class="world-num">Monde 01 • Noir &amp; Or</span>
+              <span class="swatches" aria-hidden="true">
+                <i style="background:#0C0A09"></i>
+                <i style="background:#C9A461"></i>
+              </span>
+            </div>
+            <strong>mistertwin.com</strong>
+            <small>Crooner, Restaurants, Hôtels &amp; Mariages chic</small>
+          </button>
+
+          <button type="button" class="world-tab" role="tab" aria-selected="false" data-world-tab="simha" style="--tab-accent:#F2D675;">
+            <div class="world-tab-top">
+              <span class="world-num">Monde 02 • Saphir &amp; Or</span>
+              <span class="swatches" aria-hidden="true">
+                <i style="background:#081120"></i>
+                <i style="background:#D4AF37"></i>
+              </span>
+            </div>
+            <strong>mistertwin.com/simha</strong>
+            <small>Mariages juifs, Bar-Mitzva, Pessah, Israël &amp; Twins</small>
+          </button>
+
+          <button type="button" class="world-tab" role="tab" aria-selected="false" data-world-tab="seniors" style="--tab-accent:#EBD5A7;">
+            <div class="world-tab-top">
+              <span class="world-num">Monde 03 • Ivoire &amp; Or</span>
+              <span class="swatches" aria-hidden="true">
+                <i style="background:#FAF7F0"></i>
+                <i style="background:#9A7332"></i>
+              </span>
+            </div>
+            <strong>mistertwin.com/seniors</strong>
+            <small>EHPAD, Résidences Seniors, CCAS &amp; Fiche A4</small>
+          </button>
+        </div>
+
+        <!-- PANEL 1: MISTERTWIN.COM (CROONER / RESTOS) -->
+        <div class="world-panel is-active" data-world-panel="crooner" role="tabpanel">
+          <div class="world-info">
+            <span class="world-url-badge">mistertwin.com/</span>
+            <h3>Le Crooner Club <em>Noir &amp; Or</em></h3>
+            <p>Ta vitrine de prestige pour signer des restaurants, brasseries festives, bars lounge, hôtels et mariages généralistes. <strong>Zéro mention</strong> de bar-mitzvah, Pessah ni EHPAD — un écrin 100&nbsp;% classe qui vend ton vrai atout : <em>crooner au dîner, DJ &amp; années 80 à 22h30</em>.</p>
+            <ul class="world-highlights">
+              <li>Switch interactif <strong>Acte I Crooner Lounge → Acte II Soul, Funk &amp; DJ</strong></li>
+              <li>Tes vidéos 2025–2026 (Jazz &amp; Soul, Set Lounge, B52, St-Tropez) en lecteur plein écran</li>
+              <li>Fiche technique pro 2 m² &amp; configurateur WhatsApp instantané</li>
+            </ul>
+            <div class="world-actions">
+              <a href="/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Ouvrir mistertwin.com ↗</a>
+              <button type="button" class="btn btn-ghost" data-copy-path="/">Copier le lien</button>
+              <button type="button" class="btn btn-wa" data-share-path="/" data-share-title="Mister Twin — Crooner Live &amp; DJ" data-share-msg="Bonjour, voici mon nouveau site pour découvrir ma voix et mes soirées live Crooner &amp; DJ :">Partager</button>
+            </div>
+            <div class="world-subpages">
+              <div class="world-subpages-label">3 pages dans cet univers</div>
+              <div class="subpage-chips">
+                <span class="subchip"><a href="/" target="_blank" rel="noopener noreferrer">Accueil / ↗</a><button type="button" data-copy-path="/">Copier</button></span>
+                <span class="subchip"><a href="/restaurants/" target="_blank" rel="noopener noreferrer">/restaurants ↗</a><button type="button" data-copy-path="/restaurants/">Copier</button></span>
+                <span class="subchip"><a href="/mariages/" target="_blank" rel="noopener noreferrer">/mariages ↗</a><button type="button" data-copy-path="/mariages/">Copier</button></span>
+              </div>
+            </div>
           </div>
-        </article>
-        <article class="gift-card" data-theme="saphir-royal">
-          <h3>
-            <a class="page-link" href="/mariage-juif/">
-              Mariage juif <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/mariage-juif</span>
-            </a>
-          </h3>
-          <p>Aux couples et organisateurs qui préparent le henné, la houppa, la hora et la soirée dansante.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Mariage juif" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fmariage-juif%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Mariage juif">Partager</a>
+
+          <div class="mini-browser" aria-hidden="true">
+            <div class="mini-chrome">
+              <div class="mini-dots"><span></span><span></span><span></span></div>
+              <div class="mini-bar">mistertwin.com</div>
+              <span style="font-size:0.68rem;color:#C9A461;">Noir &amp; Or</span>
+            </div>
+            <div class="mini-body mock-noir">
+              <div class="mock-nav">
+                <span class="mock-nav-brand" style="color:#E5C98F;">MISTER TWIN</span>
+                <span class="mock-nav-links"><span>Restaurants</span><span>Mariages</span><span>Contact</span></span>
+              </div>
+              <div class="mock-hero">
+                <div>
+                  <div class="mock-kicker" style="color:#C9A461;">Crooner • Jazz • Lounge • DJ</div>
+                  <div class="mock-title">La voix de vos <em style="color:#E5C98F;">plus belles soirées</em>.</div>
+                  <div class="mock-copy">Velours d’un crooner pendant le dîner, énergie Soul, Funk &amp; Années 80 quand la salle s’anime.</div>
+                  <div class="mock-btns">
+                    <span class="mock-btn" style="background:#C9A461;color:#0C0A09;">▶ Set Jazz &amp; Soul</span>
+                    <span class="mock-btn" style="border:1px solid rgba(201,164,97,0.5);color:#F5EFE6;">WhatsApp</span>
+                  </div>
+                </div>
+                <img class="mock-img" src="../img/yves-crooner.jpg" alt="" style="border:1px solid rgba(201,164,97,0.45);filter:contrast(1.06) sepia(0.18) saturate(0.86);">
+              </div>
+              <div class="mock-strip">
+                <span class="mock-tag" style="background:rgba(201,164,97,0.16);color:#E5C98F;">Grand Lyon &amp; Côte d’Azur</span>
+                <span class="mock-tag" style="background:rgba(255,255,255,0.06);color:#D5CCC0;">Sono autonome 2 m²</span>
+                <span class="mock-tag" style="background:rgba(255,255,255,0.06);color:#D5CCC0;">100 % Laïque</span>
+              </div>
+            </div>
           </div>
-        </article>
-        <article class="gift-card" data-theme="saphir-royal">
-          <h3>
-            <a class="page-link" href="/barmitzva/">
-              Bar &amp; bat-mitsva <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/barmitzva</span>
-            </a>
-          </h3>
-          <p>Aux parents qui souhaitent réunir les ados, la famille et les amis sur la piste de danse.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Bar et bat-mitsva" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fbarmitzva%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Bar et bat-mitsva">Partager</a>
+        </div>
+
+        <!-- PANEL 2: /SIMHA (SAPHIR & OR — 6 PAGES) -->
+        <div class="world-panel" data-world-panel="simha" role="tabpanel">
+          <div class="world-info">
+            <span class="world-url-badge">mistertwin.com/simha</span>
+            <h3>Le Portail Communautaire <em>Saphir &amp; Or</em></h3>
+            <p>Un <strong>vrai mini-site de 6 pages</strong> caché derrière un lien discret tout en bas du footer. Ambiance Bleu Nuit Saphir &amp; Or Royal, menu fixe immuable entre toutes les pages, et <strong>double contact direct France (toi) &amp; Israël (Frédéric)</strong>.</p>
+            <ul class="world-highlights">
+              <li>Chaque grande recherche Google a sa page dédiée : <strong>Mariage Juif</strong>, <strong>Bar-Mitzva</strong>, <strong>Croisières &amp; Pessah</strong></li>
+              <li>Page <strong>/israel</strong> mettant en avant <strong>Frédéric solo sur place</strong> (0 billet d’avion), ta venue, ou le duo</li>
+              <li>Page <strong>/twins</strong> dédiée aux grandes réunions des <strong>Twin Brothers</strong> + musiciens</li>
+            </ul>
+            <div class="world-actions">
+              <a href="/simha/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Ouvrir /simha ↗</a>
+              <button type="button" class="btn btn-ghost" data-copy-path="/simha/">Copier le lien</button>
+              <button type="button" class="btn btn-wa" data-share-path="/simha/" data-share-title="Univers Simha — Yves &amp; Frédéric Azoulay" data-share-msg="Bonjour, voici notre portail dédié aux mariages, bar-mitzvahs, séjours de Pessah et événements France / Israël :">Partager</button>
+            </div>
+            <div class="world-subpages">
+              <div class="world-subpages-label">6 pages reliées entre elles</div>
+              <div class="subpage-chips">
+                <span class="subchip"><a href="/simha/" target="_blank" rel="noopener noreferrer">/simha ↗</a><button type="button" data-copy-path="/simha/">Copier</button></span>
+                <span class="subchip"><a href="/mariage-juif/" target="_blank" rel="noopener noreferrer">/mariage-juif ↗</a><button type="button" data-copy-path="/mariage-juif/">Copier</button></span>
+                <span class="subchip"><a href="/barmitzva/" target="_blank" rel="noopener noreferrer">/barmitzva ↗</a><button type="button" data-copy-path="/barmitzva/">Copier</button></span>
+                <span class="subchip"><a href="/croisieres/" target="_blank" rel="noopener noreferrer">/croisieres ↗</a><button type="button" data-copy-path="/croisieres/">Copier</button></span>
+                <span class="subchip"><a href="/israel/" target="_blank" rel="noopener noreferrer">/israel ↗</a><button type="button" data-copy-path="/israel/">Copier</button></span>
+                <span class="subchip"><a href="/twins/" target="_blank" rel="noopener noreferrer">/twins ↗</a><button type="button" data-copy-path="/twins/">Copier</button></span>
+              </div>
+            </div>
           </div>
-        </article>
-        <article class="gift-card" data-theme="saphir-royal">
-          <h3>
-            <a class="page-link" href="/croisieres/">
-              Croisières &amp; séjours <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/croisieres</span>
-            </a>
-          </h3>
-          <p>Aux agences, responsables de programmes casher et organisateurs de séjours de Pessah, d’été ou de ski.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Croisières et séjours" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fcroisieres%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Croisières et séjours">Partager</a>
+
+          <div class="mini-browser" aria-hidden="true">
+            <div class="mini-chrome">
+              <div class="mini-dots"><span></span><span></span><span></span></div>
+              <div class="mini-bar">mistertwin.com/simha</div>
+              <span style="font-size:0.68rem;color:#F2D675;">Saphir &amp; Or</span>
+            </div>
+            <div class="mini-body mock-saphir">
+              <div class="mock-nav">
+                <span class="mock-nav-brand" style="color:#F2D675;">MISTER TWIN</span>
+                <span class="mock-nav-links"><span>Mariages</span><span>Pessah</span><span>Israël</span><span>Twins</span></span>
+              </div>
+              <div class="mock-hero">
+                <div>
+                  <div class="mock-kicker" style="color:#D4AF37;">France • Israël • Croisières</div>
+                  <div class="mock-title">L’énergie de toutes vos <em style="color:#F2D675;">simhas &amp; séjours</em>.</div>
+                  <div class="mock-copy">Houppa live, Hora, Mizrahi, séjours 8–12 jours &amp; Mimouna — Yves (FR), Frédéric (IL) ou Duo.</div>
+                  <div class="mock-btns">
+                    <span class="mock-btn" style="background:#25D366;color:#05200E;">WhatsApp FR</span>
+                    <span class="mock-btn" style="border:1px solid rgba(212,175,55,0.55);color:#F7F4EC;">WhatsApp IL</span>
+                  </div>
+                </div>
+                <img class="mock-img is-wide" src="../img/twins-duo.jpg" alt="" style="border:1px solid rgba(212,175,55,0.5);">
+              </div>
+              <div class="mock-strip">
+                <span class="mock-tag" style="background:rgba(212,175,55,0.18);color:#F2D675;">6 pages SEO dédiées</span>
+                <span class="mock-tag" style="background:rgba(255,255,255,0.08);color:#D6E0F0;">Frédéric solo en Israël</span>
+              </div>
+            </div>
           </div>
-        </article>
+        </div>
+
+        <!-- PANEL 3: /SENIORS (IVOIRE DOUX & OR ANTIQUE) -->
+        <div class="world-panel" data-world-panel="seniors" role="tabpanel">
+          <div class="world-info">
+            <span class="world-url-badge">mistertwin.com/seniors</span>
+            <h3>La Vitrine Pro <em>Ivoire &amp; Or</em></h3>
+            <p>Complètement séparée du monde nocturne : une page claire, apaisante et hyper crédible pensée dans le vocabulaire des <strong>directions d’EHPAD, animatrices, résidences autonomie et CCAS</strong> du Rhône — taillée pour décrocher du récurrent toute l’année.</p>
+            <ul class="world-highlights">
+              <li>Parle leur langage : <strong>Projet de vie, Alzheimer / PASA, confort appareils auditifs, créneau 14h30–15h45</strong></li>
+              <li><strong>Offre Séance Découverte</strong> + <strong>Forfaits Anniversaires du mois (6 ou 10 dates)</strong> + règlement <strong>GUSO</strong></li>
+              <li><strong>Bouton « Imprimer la fiche A4 »</strong> pour que l’animatrice la pose direct sur le bureau de sa directrice !</li>
+            </ul>
+            <div class="world-actions">
+              <a href="/seniors/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Ouvrir /seniors ↗</a>
+              <button type="button" class="btn btn-ghost" data-copy-path="/seniors/">Copier le lien</button>
+              <button type="button" class="btn btn-wa" data-share-path="/seniors/" data-share-title="Yves Azoulay — Animations Musicales Seniors &amp; EHPAD" data-share-msg="Bonjour, voici ma présentation dédiée aux animations musicales en EHPAD, résidences seniors et CCAS (avec fiche A4 imprimable) :">Partager</button>
+            </div>
+            <div class="world-subpages">
+              <div class="world-subpages-label">Inclut la vidéo EHPAD d’octobre 2026 &amp; le calendrier annuel (Semaine Bleue, Galette, Noël…)</div>
+            </div>
+          </div>
+
+          <div class="mini-browser" aria-hidden="true">
+            <div class="mini-chrome">
+              <div class="mini-dots"><span></span><span></span><span></span></div>
+              <div class="mini-bar">mistertwin.com/seniors</div>
+              <span style="font-size:0.68rem;color:#EBD5A7;">Ivoire &amp; Or</span>
+            </div>
+            <div class="mini-body mock-ivoire">
+              <div class="mock-nav" style="border-bottom-color:rgba(154,115,50,0.25);">
+                <span class="mock-nav-brand" style="color:#1F1B17;">YVES AZOULAY</span>
+                <span class="mock-nav-links" style="color:#4D453C;"><span>Répertoire</span><span>Formules</span><span>GUSO</span></span>
+              </div>
+              <div class="mock-hero">
+                <div>
+                  <div class="mock-kicker" style="color:#9A7332;">Lyon • Rhône (69) • Ain • Isère</div>
+                  <div class="mock-title" style="color:#1F1B17;">Un après-midi musical <em style="color:#9A7332;">chaleureux</em> pour vos résidents.</div>
+                  <div class="mock-copy" style="color:#4D453C;">Séance découverte ou rendez-vous mensuel des anniversaires. Volume doux &amp; GUSO en 5 min.</div>
+                  <div class="mock-btns">
+                    <span class="mock-btn" style="background:#9A7332;color:#FAF7F0;">▶ Vidéo EHPAD</span>
+                    <span class="mock-btn" style="border:1px solid #9A7332;color:#1F1B17;">🖨️ Fiche A4</span>
+                  </div>
+                </div>
+                <img class="mock-img" src="../img/yves-crooner.jpg" alt="" style="border:2px solid #FFFFFF;box-shadow:0 8px 18px rgba(0,0,0,0.14);">
+              </div>
+              <div class="mock-strip" style="border-top-color:rgba(154,115,50,0.2);">
+                <span class="mock-tag" style="background:rgba(154,115,50,0.14);color:#7A5920;">GUSO clé en main</span>
+                <span class="mock-tag" style="background:#FFFFFF;color:#4D453C;border:1px solid rgba(154,115,50,0.25);">Déplacement inclus 69</span>
+                <span class="mock-tag" style="background:#FFFFFF;color:#4D453C;border:1px solid rgba(154,115,50,0.25);">Forfaits 6 / 10 dates</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- At-a-glance 3 Master Cards (Always visible for fast bookmark use!) -->
+        <div class="pillars-grid" aria-label="Les 3 portes d'entrée principales">
+          <article class="pillar-card p-noir">
+            <span class="pillar-label">Porte 01 • Grand Public</span>
+            <h3>Mister Twin</h3>
+            <div class="pillar-addr">mistertwin.com/</div>
+            <p>Restaurants, brasseries, bars lounge, hôtels et mariages chic. 100&nbsp;% Noir &amp; Or.</p>
+            <div class="pillar-actions">
+              <a href="/" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-full">Ouvrir ↗</a>
+              <button type="button" class="btn btn-ghost" data-copy-path="/">Copier</button>
+              <button type="button" class="btn btn-wa" data-share-path="/" data-share-title="Mister Twin" data-share-msg="Bonjour, voici mon site Crooner Live &amp; DJ :">Partager</button>
+            </div>
+          </article>
+
+          <article class="pillar-card p-saphir">
+            <span class="pillar-label">Porte 02 • Communautaire</span>
+            <h3>Univers Simha</h3>
+            <div class="pillar-addr">mistertwin.com/simha</div>
+            <p>Mariages juifs, bar-mitzvahs, croisières Pessah, Israël (Frédéric) &amp; Twin Brothers.</p>
+            <div class="pillar-actions">
+              <a href="/simha/" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-full">Ouvrir ↗</a>
+              <button type="button" class="btn btn-ghost" data-copy-path="/simha/">Copier</button>
+              <button type="button" class="btn btn-wa" data-share-path="/simha/" data-share-title="Univers Simha" data-share-msg="Bonjour, voici notre portail mariages, bar-mitzvahs, Pessah &amp; Israël :">Partager</button>
+            </div>
+          </article>
+
+          <article class="pillar-card p-ivoire">
+            <span class="pillar-label">Porte 03 • Établissements</span>
+            <h3>EHPAD &amp; Seniors</h3>
+            <div class="pillar-addr">mistertwin.com/seniors</div>
+            <p>Maisons de retraite, résidences seniors &amp; CCAS : GUSO, forfaits récurrents &amp; fiche A4.</p>
+            <div class="pillar-actions">
+              <a href="/seniors/" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-full">Ouvrir ↗</a>
+              <button type="button" class="btn btn-ghost" data-copy-path="/seniors/">Copier</button>
+              <button type="button" class="btn btn-wa" data-share-path="/seniors/" data-share-title="Yves Azoulay — Seniors &amp; EHPAD" data-share-msg="Bonjour, voici ma page dédiée aux animations musicales en EHPAD &amp; résidences seniors :">Partager</button>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="gift-section" id="duo" aria-labelledby="duo-title">
-      <h2 id="duo-title">Avec Frédéric et en Israël</h2>
-      <div class="gift-links">
-        <article class="gift-card" data-theme="saphir-royal">
-          <h3>
-            <a class="page-link" href="/twins/">
-              Les Twin Brothers <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/twins</span>
-            </a>
-          </h3>
-          <p>Aux clients qui veulent vous voir et vous entendre ensemble, sur scène, avec ou sans musiciens.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Les Twin Brothers" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Ftwins%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Les Twin Brothers">Partager</a>
+    <!-- QUICK-SEND LAUNCHER ("QUI AS-TU EN FACE DE TOI ?") -->
+    <section class="section" id="envoi">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Ton Outil de Poche au Quotidien</div>
+          <h2>Qui as-tu <em>en face de toi</em> ?</h2>
+          <p>Touche le profil de ton interlocuteur : on te prépare le bon lien précis et un petit message propre prêt à partir sur WhatsApp, SMS ou mail.</p>
+        </div>
+
+        <div class="launcher-box">
+          <div class="persona-pills" role="group" aria-label="Choisir un interlocuteur">
+            <button type="button" class="persona-pill is-active" data-persona="resto">🍽️ Restaurateur / Hôtel</button>
+            <button type="button" class="persona-pill" data-persona="general">🎙️ Contact général</button>
+            <button type="button" class="persona-pill" data-persona="mariage">🥂 Mariage chic</button>
+            <button type="button" class="persona-pill" data-persona="simha">✦ Portail Simha</button>
+            <button type="button" class="persona-pill" data-persona="mariagejuif">💍 Mariage juif / Houppa</button>
+            <button type="button" class="persona-pill" data-persona="barmitzva">🎉 Bar / Bat-Mitzva</button>
+            <button type="button" class="persona-pill" data-persona="croisiere">🚢 Croisière / Pessah</button>
+            <button type="button" class="persona-pill" data-persona="israel">🇮🇱 Fête en Israël</button>
+            <button type="button" class="persona-pill" data-persona="twins">👯 Duo Twin Brothers</button>
+            <button type="button" class="persona-pill" data-persona="seniors">🏡 EHPAD / Mairie / CCAS</button>
           </div>
-        </article>
-        <article class="gift-card" data-theme="saphir-royal">
-          <h3>
-            <a class="page-link" href="/israel/">
-              Événements en Israël <span class="page-arrow" aria-hidden="true">↗</span>
-              <span class="page-address">mistertwin.com/israel</span>
-            </a>
-          </h3>
-          <p>Aux familles francophones qui veulent comparer Frédéric sur place, ta venue en Israël et le duo.</p>
-          <div class="page-actions">
-            <button type="button" class="copy-link" aria-label="Copier le lien vers Événements en Israël" hidden>Copier le lien</button>
-            <a class="share-link" href="https://wa.me/?text=https%3A%2F%2Fmistertwin.com%2Fisrael%2F" target="_blank" rel="noopener noreferrer" aria-label="Partager Événements en Israël">Partager</a>
+
+          <div class="launcher-result" aria-live="polite">
+            <div>
+              <span class="launcher-url" id="launcher-url">mistertwin.com/restaurants/</span>
+              <h3 id="launcher-title">Spécial Restaurants, Brasseries &amp; Hôtels</h3>
+              <p id="launcher-desc">Vend la formule 2-en-1 (Crooner feutré à 20h → Soul/80s &amp; DJ à 22h30), le volume maîtrisé et la fiche technique 2 m².</p>
+              <div class="launcher-preview-msg" id="launcher-msg">« Bonjour, voici ma présentation spéciale restaurants &amp; hôtels : https://mistertwin.com/restaurants/ »</div>
+            </div>
+            <div class="launcher-btns">
+              <button type="button" id="launcher-share" class="btn btn-wa">Envoyer le lien + message</button>
+              <button type="button" id="launcher-copy" class="btn btn-gold">Copier juste l’adresse</button>
+              <a id="launcher-open" href="/restaurants/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Ouvrir la page ↗</a>
+            </div>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <div class="gift-reminder">
-      <p>Garde cette page dans tes favoris pour retrouver tous tes liens à tout moment.</p>
-      <a href="#haut">Retour en haut ↑</a>
-    </div>
+    <!-- UMAMI STATS COCKPIT -->
+    <section class="section" id="stats" style="padding-top:10px;">
+      <div class="wrap">
+        <div class="stats-cockpit">
+          <div>
+            <div class="eyebrow">Tableau de Bord Privé • Umami</div>
+            <h2>Tes <em>statistiques</em> en temps réel</h2>
+            <p>Sans cookies envahissants ni pub : suis exactement qui visite ton site, quelles pages cartonnent et combien de personnes cliquent pour t’appeler, lancer tes vidéos ou t’écrire sur WhatsApp.</p>
+            <div class="stats-metrics">
+              <div class="stat-chip">
+                <strong>Visiteurs &amp; Villes</strong>
+                <span>Lyon, Paris, Israël… en direct</span>
+              </div>
+              <div class="stat-chip">
+                <strong>Top Pages</strong>
+                <span>Compare /, /simha et /seniors</span>
+              </div>
+              <div class="stat-chip">
+                <strong>Clics Contact</strong>
+                <span>WhatsApp, appels &amp; vidéos suivis</span>
+              </div>
+            </div>
+            <a href="https://cloud.umami.is/share/tohK5FZPrzFKwSRb" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+              Ouvrir mes statistiques Umami ↗
+            </a>
+          </div>
+
+          <div class="stats-visual">
+            <div class="stats-visual-head">
+              <span>mistertwin.com • Suivi actif</span>
+              <span class="live-pill">LIVE</span>
+            </div>
+            <div class="spark-bars" aria-hidden="true">
+              <span style="--h:34%;--d:0s"></span>
+              <span style="--h:48%;--d:0.15s"></span>
+              <span style="--h:42%;--d:0.3s"></span>
+              <span style="--h:66%;--d:0.45s"></span>
+              <span style="--h:58%;--d:0.6s"></span>
+              <span style="--h:76%;--d:0.75s"></span>
+              <span style="--h:62%;--d:0.9s"></span>
+              <span style="--h:88%;--d:1.05s"></span>
+              <span style="--h:74%;--d:1.2s"></span>
+              <span style="--h:94%;--d:1.35s"></span>
+              <span style="--h:82%;--d:1.5s"></span>
+              <span style="--h:100%;--d:1.65s"></span>
+            </div>
+            <div class="stats-code-note">
+              <span>Accès caché sur toutes les pages : petite étoile <strong>✦</strong> en bas du footer</span>
+              <span class="pin-pill">0001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEVIN'S PRACTICAL NOTES & SAV -->
+    <section class="section" style="padding-top:16px;">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Mode d’Emploi &amp; Prochaine Étape</div>
+          <h2>3 petites choses pour <em>tout déchirer</em></h2>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card">
+            <span class="note-icon" aria-hidden="true">🎬</span>
+            <h3>Tes vidéos (l’angle mort de l’IA)</h3>
+            <p>L’IA n’a que quelques images et du texte pour juger l’ambiance d’une vidéo. Envoie-moi tes meilleurs liens (YouTube de préférence) en me précisant sur quelle page les mettre.</p>
+          </article>
+          <article class="note-card">
+            <span class="note-icon" aria-hidden="true">📱</span>
+            <h3>Ajoute le lien en bio Insta &amp; TikTok</h3>
+            <p>Tes comptes <strong>@yves.azoulay</strong> et <strong>@yvesazoulay1</strong> tournent super bien, mais aucun des deux ne pointe encore vers <strong>mistertwin.com</strong>. Ajoute-le en bio : un patron curieux passe de ta vidéo à ton WhatsApp en 2 secondes.</p>
+          </article>
+          <article class="note-card">
+            <span class="note-icon" aria-hidden="true">✉️</span>
+            <h3>Envoie-moi ton gros pavé</h3>
+            <p>Quand tu auras le temps, envoie-moi un bon gros mail avec tout ce que tu veux changer, corriger ou ajouter — textes, photos, nouveaux lieux, ou même de nouvelles pages.</p>
+          </article>
+        </div>
+
+        <div class="bookmark-banner">
+          <p><strong>⭐ Astuce téléphone :</strong> garde <code>mistertwin.com/yves</code> en favori (ou <em>Partager → Sur l’écran d’accueil</em>) pour avoir tes 3 mondes, tes raccourcis WhatsApp et tes stats comme une petite appli privée.</p>
+          <button type="button" class="btn btn-ghost" data-celebrate>Fêter la V2 ✦</button>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="gift-footer">
-    <div class="gift-wrap">
-      <span class="footer-star" aria-hidden="true">✦</span>
-      <p>Le SAV est inclus.</p>
-      <span>Kévin</span>
+  <footer class="yves-footer">
+    <div class="wrap">
+      <div style="color:var(--gold);font-size:1.4rem;" aria-hidden="true">✦</div>
+      <p class="footer-sig">Le SAV est inclus.</p>
+      <div class="footer-from">— Kévin</div>
     </div>
   </footer>
 
-  <div class="gift-confetti" aria-hidden="true"></div>
-  <div class="gift-feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="yves.js?v=20261220"></script>
 </body>
 </html>
