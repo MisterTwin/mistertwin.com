@@ -179,7 +179,7 @@
       msg: "Bonjour, voici notre page dédiée aux événements francophones en Israël (Les Twin Brothers réunis & musiciens live sur place) :"
     },
     frederic: {
-      path: "/frederic/",
+      path: "https://frederic.mistertwin.com/",
       title: "Page Solo Trilingue de Frédéric en Israël (FR / EN / עברית)",
       desc: "Mini-site autonome 100 % dédié à Frédéric (DJ Live, chanteur, tradition & fêtes juives, Shomer Chabbat, 054-909-3496) avec switch FR / EN / hébreu RTL.",
       msg: "Bonjour, voici la page officielle de mon frère Frédéric Azoulay (DJ Live & chanteur en Israël — FR / EN / עברית) :"
