@@ -1001,6 +1001,9 @@ p {
 
 .mock-img.is-wide {
   aspect-ratio: 4 / 3.2;
+  background:
+    radial-gradient(ellipse 78% 75% at 50% 42%, rgba(56, 118, 200, 0.32), transparent 70%),
+    linear-gradient(180deg, #0E1E3D 0%, #050C1B 100%);
 }
 
 .mock-strip {
